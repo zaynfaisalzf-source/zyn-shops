@@ -1,0 +1,2282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>ZYN — One Marketplace. Endless Possibilities.</title>
+<meta name="description" content="ZYN — Pakistan's premium multi-vendor marketplace. One Marketplace. Endless Possibilities. Independent shops, branded storefronts and Cash on Delivery." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#09090B; --bg2:#111114; --surface:#18181D; --surface2:#1F1F23; --surface3:#232329;
+  --ink:#FFFFFF; --ink2:#A1A1AA; --ink3:#71717A;
+  --line:#29292E; --line2:#34343B;
+  --accent:#FF6500; --accent2:#FF8A3D; --purple:#793BFF; --purple2:#A78BFA;
+  --ok:#34D399; --ok-bg:rgba(52,211,153,.12); --warn:#FBBF24; --warn-bg:rgba(251,191,36,.12); --bad:#F87171; --bad-bg:rgba(248,113,113,.12);
+  --radius:18px; --shadow:0 18px 50px rgba(0,0,0,.55);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(700px 380px at 85% -80px,rgba(121,59,255,.14),transparent 65%),radial-gradient(600px 320px at -10% 30%,rgba(255,101,0,.06),transparent 60%)}
+#app{position:relative;z-index:1}
+a{color:var(--accent2);text-decoration:none}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.6rem}
+button{font-family:inherit}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+@media(max-width:640px){.wrap{padding:0 16px} body{padding-bottom:74px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:12px 24px;font-weight:800;font-size:15px;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;letter-spacing:.1px}
+.btn:hover{background:#FF741F;box-shadow:0 10px 28px rgba(255,101,0,.32)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2)}
+.btn.ghost:hover{background:var(--surface2);box-shadow:none}
+.btn.dark{background:#fff;color:#09090B}
+.btn.dark:hover{background:#E4E4E7;box-shadow:none}
+.btn.small{padding:9px 17px;font-size:13.5px;min-height:2.5rem}
+.btn:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.btn.danger{background:#DC2626}
+input,select,textarea{width:100%;padding:12px 15px;border:1px solid var(--line);border-radius:13px;background:var(--bg2);color:var(--ink);font:inherit;font-size:15px}
+input::placeholder,textarea::placeholder{color:var(--ink3)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--purple);outline-offset:1px;border-color:transparent}
+label{display:block;font-weight:700;font-size:13px;letter-spacing:.2px;margin:16px 0 6px;color:#E4E4E7}
+label:first-child{margin-top:0}
+.hint{font-size:12.5px;color:var(--ink2);font-weight:500;margin-top:5px;line-height:1.5}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.2px}
+.pill.ok{background:var(--ok-bg);color:var(--ok)}
+.pill.warn{background:var(--warn-bg);color:var(--warn)}
+.pill.bad{background:var(--bad-bg);color:var(--bad)}
+.pill.soft{background:rgba(121,59,255,.16);color:var(--purple2)}
+/* Header */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(9,9,11,.78);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:13px 0}
+.logo{font-family:"Sora",sans-serif;font-size:27px;font-weight:800;letter-spacing:2.5px;color:var(--ink);line-height:1;display:inline-block}
+.logo .zyn{background:linear-gradient(120deg,#fff 20%,var(--purple2) 55%,var(--purple));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.logo span{color:var(--ink)}
+.logo small{display:block;font-family:"Manrope",sans-serif;font-size:9px;letter-spacing:3.2px;color:var(--ink2);font-weight:700;margin-top:4px}
+.shoplogo{font-family:"Sora",sans-serif;font-size:22px;font-weight:800;letter-spacing:.4px;color:var(--ink);line-height:1.1}
+.shoplogo small{display:block;font-family:"Manrope",sans-serif;font-size:9.5px;letter-spacing:2.6px;color:var(--ink2);font-weight:700;margin-top:3px;text-transform:uppercase}
+.nav{margin-left:auto;display:flex;gap:2px;align-items:center;flex-wrap:wrap}
+.nav a,.nav button{color:#E4E4E7;font-weight:700;font-size:14px;padding:9px 13px;border-radius:999px;background:none;border:0;cursor:pointer;transition:background .2s,color .2s}
+.nav a:hover,.nav button:hover{background:var(--surface2);color:#fff}
+.nav a.navcta{background:var(--accent);color:#fff}
+.nav a.navcta:hover{background:#FF741F}
+.bagbtn{position:relative;background:var(--accent)!important;color:#fff!important}
+.bagcount{position:absolute;top:-5px;right:-5px;background:var(--purple);color:#fff;font-size:11px;font-weight:800;min-width:21px;height:21px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid var(--bg)}
+@media(max-width:640px){.nav .hidelink{display:none}.logo{font-size:24px}.topbar-in{padding:11px 0}}
+/* Hero */
+.hero{border-radius:26px;padding:52px 36px;color:#fff;position:relative;overflow:hidden;margin:22px 0;background:var(--bg2);border:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 300px at 88% 0%,rgba(121,59,255,.32),transparent 62%),radial-gradient(480px 280px at 0% 110%,rgba(255,101,0,.20),transparent 60%);pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.hero h1{font-family:"Sora",sans-serif;font-size:clamp(32px,5.6vw,54px);line-height:1.06;margin:0 0 14px;font-weight:800;letter-spacing:-1px;max-width:680px}
+.hero p{margin:0 0 10px;font-size:clamp(15px,2.4vw,18px);color:#D4D4D8;max-width:580px;line-height:1.6}
+.hero .addr{display:inline-block;margin-top:14px;background:rgba(255,255,255,.07);border:1px solid var(--line2);padding:7px 15px;border-radius:999px;font-weight:700;font-size:13px;color:#E4E4E7}
+.hero-eyebrow{font-size:11.5px;font-weight:800;letter-spacing:3.4px;text-transform:uppercase;color:var(--purple2);margin-bottom:14px}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hero-img{position:absolute;right:0;top:0;bottom:0;width:42%;object-fit:cover;opacity:.9;-webkit-mask-image:linear-gradient(90deg,transparent,#000 38%);mask-image:linear-gradient(90deg,transparent,#000 38%)}
+@media(max-width:760px){.hero{padding:38px 24px}.hero-img{width:100%;opacity:.28;-webkit-mask-image:linear-gradient(180deg,transparent,#000 55%);mask-image:linear-gradient(180deg,transparent,#000 55%)}}
+.platform-hero{background:var(--bg2)}
+.shop-hero{border-color:var(--line2)}
+.trustrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.trustrow span{font-size:12.5px;font-weight:700;color:#D4D4D8;background:rgba(255,255,255,.06);border:1px solid var(--line2);padding:6px 12px;border-radius:999px}
+/* Grids & cards */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:1fr 1fr;gap:12px}}
+.shopgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+@media(max-width:640px){.shopgrid{grid-template-columns:1fr}}
+.pcard{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.22,.8,.32,1),border-color .25s,box-shadow .3s}
+.pcard:hover{transform:translateY(-6px);border-color:var(--line2);box-shadow:var(--shadow)}
+.pcard .pimg{aspect-ratio:4/5;background:var(--surface2);position:relative;overflow:hidden;cursor:pointer}
+.pcard .pimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.22,.8,.32,1)}
+.pcard:hover .pimg img{transform:scale(1.08)}
+.pcard .pbody{padding:15px 16px 17px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pcard h3{margin:0;font-size:15.5px;line-height:1.35;font-weight:700}
+.price{font-weight:800;font-size:17px;color:#fff}
+.price s{color:var(--ink3);font-weight:600;font-size:14px;margin-right:7px}
+.savepill{color:var(--ok);font-size:12.5px;font-weight:800}
+.offbadge{position:absolute;top:11px;left:11px;background:var(--accent);color:#fff;font-weight:800;font-size:12.5px;padding:5px 10px;border-radius:999px;z-index:2;letter-spacing:.2px}
+.stockbadge{position:absolute;top:11px;right:11px;background:rgba(9,9,11,.72);backdrop-filter:blur(6px);color:#fff;font-weight:700;font-size:11.5px;padding:5px 10px;border-radius:999px;z-index:2}
+.quickview{position:absolute;left:12px;right:12px;bottom:12px;z-index:2;background:rgba(9,9,11,.82);backdrop-filter:blur(8px);color:#fff;border:1px solid var(--line2);border-radius:999px;padding:10px;font-weight:800;font-size:13.5px;cursor:pointer;opacity:0;transform:translateY(8px);transition:.3s}
+.pcard:hover .quickview{opacity:1;transform:none}
+@media(hover:none){.quickview{opacity:1;transform:none}}
+.cat{font-size:11px;font-weight:800;color:var(--purple2);letter-spacing:1.4px;text-transform:uppercase}
+.ph-fallback{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,var(--surface3),var(--surface2))}
+.ph-fallback svg{width:84px;height:84px;opacity:.55}
+/* Gallery / PDP */
+.gal-main{aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:var(--surface2);border:1px solid var(--line)}
+.gal-main img{width:100%;height:100%;object-fit:cover;display:block}
+.gthumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.gthumb{width:60px;height:60px;min-height:60px;border-radius:12px;overflow:hidden;border:2px solid var(--line);padding:0;cursor:pointer;background:var(--surface);flex:none;transition:border-color .2s}
+.gthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.gthumb.on{border-color:var(--accent)}
+.pdp{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:700px){.pdp{grid-template-columns:1fr}}
+.pdp-info{display:flex;flex-direction:column;gap:2px}
+.deli{display:grid;gap:8px;margin-top:14px}
+.deli div{background:var(--bg2);border:1px solid var(--line);border-radius:13px;padding:11px 14px;font-size:13.5px;color:var(--ink2)}
+.deli b{color:#fff}
+.related{margin-top:8px}
+.related .grid{grid-template-columns:repeat(3,1fr)}
+@media(max-width:700px){.related .grid{grid-template-columns:1fr 1fr}}
+/* Search + chips */
+.searchbar{display:flex;gap:8px;margin:20px 0 14px}
+.searchbar input{flex:1;background:var(--bg2);border-radius:999px;padding:13px 20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chip{padding:10px 19px;border-radius:999px;border:1px solid var(--line2);background:var(--surface);cursor:pointer;font-weight:700;font-size:13.5px;color:#E4E4E7;transition:.25s}
+.chip:hover{border-color:var(--ink3)}
+.chip.active{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:0 8px 22px rgba(255,101,0,.3)}
+/* Sections */
+section{padding:30px 0}
+h2.sec{font-family:"Sora",sans-serif;font-size:clamp(24px,3.6vw,34px);margin:0 0 8px;letter-spacing:-.5px;font-weight:800}
+.sub{color:var(--ink2);margin:0 0 20px;max-width:640px;line-height:1.6}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--purple2);margin-bottom:8px}
+/* Drawer / modal */
+.drawer{position:fixed;inset:0;z-index:60;display:none}
+.drawer.open{display:block}
+.drawer-bg{position:absolute;inset:0;background:rgba(0,0,0,.68);backdrop-filter:blur(3px)}
+.drawer-panel{position:absolute;top:0;right:0;bottom:0;width:min(440px,94vw);background:var(--bg2);border-left:1px solid var(--line);padding:22px;overflow:auto;box-shadow:var(--shadow)}
+.modal{position:fixed;inset:0;z-index:70;display:none;align-items:flex-start;justify-content:center;padding:14px;overflow:auto}
+.modal.open{display:flex}
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.72);backdrop-filter:blur(3px)}
+.modal-box{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:24px;width:min(880px,100%);margin:auto}
+.crow{display:flex;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.crow img{width:58px;height:58px;border-radius:12px;object-fit:cover;background:var(--surface2)}
+.qty{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line2);border-radius:999px;padding:2px;background:var(--surface)}
+.qty button{width:33px;height:33px;min-height:33px;border:0;background:none;font-size:17px;font-weight:800;cursor:pointer;color:#fff;border-radius:50%}
+.qty button:hover{background:var(--surface3)}
+.qty-lg button{width:40px;height:40px;min-height:40px;font-size:19px}
+.sumrow{display:flex;justify-content:space-between;gap:10px;padding:6px 0;font-size:14.5px;color:var(--ink2)}
+.sumrow b{color:#fff}
+.toast{position:fixed;left:50%;bottom:88px;transform:translateX(-50%) translateY(24px);background:#fff;color:#09090B;padding:12px 20px;border-radius:999px;font-weight:800;font-size:14px;z-index:90;opacity:0;pointer-events:none;transition:.25s;max-width:92vw;text-align:center;box-shadow:var(--shadow)}
+@media(min-width:641px){.toast{bottom:22px}}
+.toast.show{opacity:1;transform:translateX(-50%)}
+/* Admin */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.tab{padding:10px 17px;border-radius:999px;border:1px solid var(--line2);background:var(--surface);cursor:pointer;font-weight:700;color:#E4E4E7}
+.tab.active{background:#fff;color:#09090B;border-color:#fff}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+@media(max-width:820px){.kpi{grid-template-columns:1fr 1fr}}
+.kpi .card{padding:17px}
+.kpi b{font-size:24px;display:block;font-family:"Sora",sans-serif}
+.kpi span{font-size:12.5px;color:var(--ink2);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--ink2)}
+.tblwrap{overflow-x:auto}
+@media(max-width:640px){
+  .tblwrap table,.tblwrap thead,.tblwrap tbody,.tblwrap tr,.tblwrap td{display:block;width:100%}
+  .tblwrap thead{display:none}
+  .tblwrap tr{border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:10px;background:var(--surface)}
+  .tblwrap td{border:0;padding:4px 6px}
+}
+.pthumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.pthumb{position:relative;width:66px;height:66px;border-radius:12px;overflow:hidden;border:1px solid var(--line);flex:none}
+.pthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.pthumb button{position:absolute;top:3px;right:3px;width:22px;height:22px;min-height:22px;border:0;border-radius:50%;background:rgba(0,0,0,.7);color:#fff;font-size:14px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.lockbox{background:var(--warn-bg);border:1px dashed var(--warn);border-radius:16px;padding:18px;margin-bottom:16px;color:#FDE68A}
+.msg{border-radius:12px;padding:12px 14px;font-size:14px;font-weight:600;margin:12px 0;display:none}
+.msg.err{display:block;background:var(--bad-bg);color:#FCA5A5}
+.msg.okm{display:block;background:var(--ok-bg);color:#6EE7B7}
+.msg.warnm{display:block;background:var(--warn-bg);color:#FDE68A}
+.cooldown-note{font-size:13px;color:var(--ink2);font-weight:600;text-align:center;margin:10px 0 0;line-height:1.5}
+.resendbtn{background:none;border:0;color:var(--accent2);font:inherit;font-weight:700;cursor:pointer;padding:0;min-height:auto}
+.resendbtn:disabled{color:var(--ink3);cursor:not-allowed;font-weight:600}
+.socials{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.socials a{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.07);border:1px solid var(--line2);color:#fff;font-weight:700;font-size:13.5px;padding:8px 14px;border-radius:999px;transition:.2s}
+.socials a:hover{background:var(--surface3)}
+.socials svg{width:16px;height:16px;fill:#fff}
+/* Footer */
+.foot{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 34px;margin-top:44px;color:var(--ink2);font-size:14px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.foot-grid{grid-template-columns:1fr}}
+.foot h4{color:#fff;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 12px;font-weight:800}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot a{color:var(--ink2)}
+.foot a:hover{color:#fff}
+.foot-bottom{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;font-size:12.5px;color:var(--ink3)}
+.foot .socials a{background:var(--surface);border-color:var(--line);color:#fff}
+.foot .socials svg{fill:#fff}
+.spin{display:inline-block;width:18px;height:18px;border:3px solid var(--line2);border-top-color:var(--accent);border-radius:50%;animation:sp .8s linear infinite;vertical-align:-3px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.loading{padding:60px 0;text-align:center;color:var(--ink2);font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.two{grid-template-columns:1fr}}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.feat .card{transition:transform .25s,border-color .25s}
+.feat .card:hover{transform:translateY(-4px);border-color:var(--line2)}
+.feat .card h3{margin:0 0 6px;font-size:16.5px}
+.feat .card p{margin:0;color:var(--ink2);font-size:14.5px;line-height:1.6}
+.feat .fic{width:42px;height:42px;border-radius:12px;background:rgba(121,59,255,.15);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.feat .fic svg{width:21px;height:21px;stroke:var(--purple2)}
+.authbox{max-width:470px;margin:38px auto}
+.switcher{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.announce{background:linear-gradient(90deg,var(--purple),#5B21B6);color:#fff;text-align:center;font-weight:700;font-size:14px;padding:11px 14px;border-radius:13px;margin:16px 0 0}
+/* Storefront Pro — cinematic hero, wishlist, suggestions, zoom, sticky bar */
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(167,139,250,.15) 46%,rgba(255,101,0,.13) 56%,transparent 72%);background-size:260% 260%;animation:heroSweep 9s ease-in-out infinite;pointer-events:none}
+@keyframes heroSweep{0%{background-position:125% 0}50%{background-position:-25% 0}100%{background-position:125% 0}}
+.hero-img{animation:kenburns 18s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.13)}}
+.countdown{display:inline-flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:16px;background:rgba(255,101,0,.13);border:1px solid rgba(255,101,0,.5);padding:9px 16px;border-radius:999px;font-weight:800;font-size:13.5px;color:#FFD9C2}
+.countdown b{font-variant-numeric:tabular-nums;color:#fff;background:rgba(0,0,0,.4);padding:3px 10px;border-radius:8px;letter-spacing:1.5px}
+.wishbtn{position:absolute;top:11px;right:11px;z-index:3;width:38px;height:38px;min-height:38px;border-radius:50%;border:1px solid var(--line2);background:rgba(9,9,11,.72);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:transform .18s}
+.wishbtn:active{transform:scale(1.22)}
+.wishbtn svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.wishbtn.on svg{fill:#FF3D68;stroke:#FF3D68}
+.soldout{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(9,9,11,.42);z-index:1;pointer-events:none}
+.soldout span{background:rgba(9,9,11,.88);color:#fff;font-weight:800;font-size:12.5px;letter-spacing:1.6px;padding:7px 16px;border-radius:999px;text-transform:uppercase}
+.suggest{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--surface);border:1px solid var(--line2);border-radius:16px;overflow:hidden;z-index:30;box-shadow:var(--shadow)}
+.suggest button{display:flex;gap:11px;align-items:center;width:100%;background:none;border:0;border-bottom:1px solid var(--line);padding:9px 13px;cursor:pointer;text-align:left;color:var(--ink)}
+.suggest button:last-child{border-bottom:0}
+.suggest button:hover{background:var(--surface2)}
+.suggest img{width:40px;height:40px;border-radius:9px;object-fit:cover;background:var(--surface2);flex:none}
+.suggest .sg-n{flex:1;font-weight:700;font-size:14px}
+.suggest .sg-p{font-weight:800;font-size:13.5px;color:var(--accent2)}
+.toolsrow{display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap;margin-bottom:20px}
+.toolsrow .chips{margin-bottom:0;flex:1;min-width:200px}
+.toolsrow select{width:auto;padding:10px 14px;border-radius:999px;font-size:13.5px;font-weight:700;background:var(--surface)}
+.stickybar{display:none}
+@media(max-width:640px){
+  .stickybar{display:flex;position:fixed;left:12px;right:12px;bottom:78px;z-index:54;background:rgba(24,24,27,.95);backdrop-filter:blur(14px);border:1px solid var(--line2);border-radius:16px;padding:10px 12px;align-items:center;gap:10px;box-shadow:var(--shadow);animation:slideUp .3s cubic-bezier(.22,.8,.32,1)}
+  @keyframes slideUp{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+  .stickybar .sb-info{flex:1;font-size:13px;color:var(--ink2);line-height:1.4}
+  .stickybar .sb-info b{color:#fff;font-size:14.5px}
+}
+.gal-main{cursor:zoom-in;position:relative}
+.gal-main.zoomed{cursor:zoom-out}
+.gal-main.zoomed img{transform:scale(2.1)}
+.gal-main img{transition:transform .35s ease}
+.zoomhint{position:absolute;bottom:10px;right:10px;background:rgba(9,9,11,.78);color:#fff;font-size:11.5px;font-weight:700;padding:5px 11px;border-radius:999px;pointer-events:none;z-index:2}
+.trustgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:640px){.trustgrid{grid-template-columns:1fr}}
+.trustgrid .tcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:13px;align-items:flex-start}
+.trustgrid .tic{width:40px;height:40px;flex:none;border-radius:11px;background:rgba(255,101,0,.13);display:flex;align-items:center;justify-content:center}
+.trustgrid .tic svg{width:20px;height:20px;stroke:var(--accent2)}
+.trustgrid h4{margin:0 0 3px;font-size:14.5px}
+.trustgrid p{margin:0;color:var(--ink2);font-size:13px;line-height:1.5}
+.freebar{height:8px;border-radius:99px;background:var(--surface3);overflow:hidden;margin:2px 0 8px}
+.freebar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--purple));border-radius:99px;transition:width .4s ease}
+/* Skeletons */
+.skelgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:6px}
+@media(max-width:980px){.skelgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.skelgrid{grid-template-columns:1fr 1fr;gap:12px}}
+.skel{border-radius:20px;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.skel .si{aspect-ratio:4/5;background:var(--surface2);animation:pulse 1.3s ease-in-out infinite}
+.skel .sl{height:13px;border-radius:6px;background:var(--surface2);margin:13px 14px;animation:pulse 1.3s ease-in-out infinite}
+.skel .sl.short{width:55%}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+/* Bottom nav (mobile) */
+.bottomnav{display:none}
+@media(max-width:640px){
+  .bottomnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;background:rgba(17,17,20,.92);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
+  .bottomnav a,.bottomnav button{flex:1;background:none;border:0;color:var(--ink2);font-size:11px;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:3px;padding:5px 2px;cursor:pointer;position:relative;min-height:44px;justify-content:center}
+  .bottomnav svg{width:21px;height:21px;stroke:currentColor}
+  .bottomnav .on{color:#fff}
+  .bottomnav .bn-count{position:absolute;top:0;right:calc(50% - 19px);background:var(--accent);color:#fff;font-size:10px;font-weight:800;min-width:18px;height:18px;border-radius:999px;display:flex;align-items:center;justify-content:center}
+}
+/* Animations */
+.hero{animation:heroIn .8s cubic-bezier(.22,.8,.32,1) both}
+@keyframes heroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,.8,.32,1)}
+.rv.in{opacity:1;transform:none}
+@keyframes bump{0%{transform:scale(1)}35%{transform:scale(1.13)}100%{transform:scale(1)}}
+.bump{animation:bump .35s ease}
+.drawer-panel{animation:slideIn .32s cubic-bezier(.22,.8,.32,1)}
+@keyframes slideIn{from{transform:translateX(44px);opacity:0}to{transform:none;opacity:1}}
+.modal-box{animation:popIn .3s cubic-bezier(.22,.8,.32,1)}
+@keyframes popIn{from{transform:scale(.97) translateY(12px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important;scroll-behavior:auto !important}
+  .rv{opacity:1;transform:none}
+}
+/* ===== Marketplace ===== */
+.mkt-hero{padding:64px 36px}
+.mkt-hero h1{max-width:820px}
+.wordcycle{display:inline-block;color:var(--accent2);min-width:1ch}
+.mkt-search{display:flex;gap:8px;max-width:680px;margin-top:24px;position:relative}
+.mkt-search input{flex:1;border-radius:999px;padding:15px 22px;background:#fff;color:#09090B;border:0;font-weight:600}
+.mkt-search input::placeholder{color:#71717A}
+.catgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+@media(max-width:900px){.catgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.catgrid{grid-template-columns:1fr 1fr}}
+.catcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 14px;text-align:left;cursor:pointer;color:var(--ink);transition:.25s;width:100%}
+.catcard:hover{border-color:var(--accent);transform:translateY(-3px)}
+.catcard b{display:block;font-size:15px;margin-top:8px}
+.catcard span{font-size:12.5px;color:var(--ink2)}
+.shopcard{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.shopcard .sbanner{height:110px;position:relative;overflow:hidden;background:var(--surface2)}
+.shopcard .sbanner img{width:100%;height:100%;object-fit:cover;display:block}
+.shopcard .sbody{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.official{display:inline-flex;align-items:center;gap:6px;background:var(--purple);color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;padding:4px 10px;border-radius:999px;text-transform:uppercase}
+.hscroll{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:980px){.hscroll{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.hscroll{grid-template-columns:1fr 1fr;gap:12px}}
+.pcard .shopname{font-size:12px;color:var(--ink2);font-weight:700}
+.pcard .shopname a{color:var(--ink2)}
+.pcard .shopname a:hover{color:var(--accent2)}
+/* ===== Store templates ===== */
+.tplwrap{--taccent:var(--accent);--tfont:"Sora",sans-serif;--tbg:transparent}
+.tplwrap .hero{font-family:inherit}
+.tpl-luxe{--taccent:#C9A86A;--tfont:Georgia,"Times New Roman",serif}
+.tpl-luxe .hero{background:#0C0A08;border-color:#3A3226}
+.tpl-luxe .hero h1{font-family:Georgia,serif;font-weight:400;letter-spacing:0}
+.tpl-luxe .btn{background:#C9A86A;color:#0C0A08}
+.tpl-neo{--taccent:#00E5FF}
+.tpl-neo .hero{background:#0A0F14;border-color:#164E63}
+.tpl-neo .hero h1{text-transform:uppercase;letter-spacing:-.5px}
+.tpl-neo .btn{background:#00E5FF;color:#04141A}
+.tpl-minimal{--taccent:#09090B}
+.tpl-minimal .hero{background:#F4F4F2;color:#18181B;border-color:#E4E4E7}
+.tpl-minimal .hero h1{color:#18181B;font-weight:600}
+.tpl-minimal .hero p{color:#52525B}
+.tpl-minimal .btn{background:#18181B;color:#fff}
+.tpl-minimal .hero-eyebrow{color:#71717A}
+.tpl-minimal .trustrow span{background:#fff;color:#3F3F46;border-color:#E4E4E7}
+.tpl-editorial{--taccent:#9A3B26}
+.tpl-editorial .hero{background:#F5EFE3;color:#1C1917;border-color:#D6CDB8}
+.tpl-editorial .hero h1{font-family:Georgia,serif;color:#1C1917;font-size:clamp(38px,6vw,62px)}
+.tpl-editorial .hero p{color:#57534E}
+.tpl-editorial .hero-eyebrow{color:#9A3B26}
+.tpl-editorial .btn{background:#1C1917;color:#F5EFE3}
+.tpl-editorial .trustrow span{background:rgba(255,255,255,.6);color:#44403C;border-color:#D6CDB8}
+.tpl-bold{--taccent:#FF6500}
+.tpl-bold .hero{background:#FF6500;border-color:#FF6500}
+.tpl-bold .hero h1{font-size:clamp(40px,6.5vw,64px);text-transform:uppercase}
+.tpl-bold .hero p{color:#FFF1E6}
+.tpl-bold .btn{background:#09090B;color:#fff}
+.tpl-bold .hero-eyebrow{color:#FFE4CC}
+.tpl-signature{--taccent:#793BFF}
+.tpl-signature .hero{background:linear-gradient(135deg,#18122B,#09090B 60%);border-color:#3B2A6B}
+.tpl-signature .btn{background:var(--purple)}
+.tplgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:820px){.tplgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.tplgrid{grid-template-columns:1fr}}
+.tplcard{border:2px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;background:var(--surface);text-align:left;color:var(--ink);padding:0;width:100%;transition:.25s}
+.tplcard:hover{border-color:var(--ink3)}
+.tplcard.on{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,101,0,.25)}
+.tplcard .tplprev{height:150px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:14px}
+.tplcard .tplmeta{padding:13px 15px}
+.tplcard .tplmeta b{font-size:15px}
+.tplcard .tplmeta p{margin:3px 0 0;color:var(--ink2);font-size:13px;line-height:1.5}
+.studioprev{border:1px solid var(--line2);border-radius:20px;overflow:hidden}
+.studioprev .sp-hero{padding:30px 24px;position:relative}
+.studioprev .sp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px}
+@media(max-width:520px){.studioprev .sp-grid{grid-template-columns:1fr 1fr}}
+.studioprev .sp-prod{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.studioprev .sp-prod img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.studioprev .sp-prod div{padding:9px 10px;font-size:12.5px}
+.swatches{display:flex;gap:8px;flex-wrap:wrap}
+.swatch{width:38px;height:38px;min-height:38px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0}
+.swatch.on{border-color:#fff;box-shadow:0 0 0 2px var(--accent)}
+.appr-pending{background:var(--warn-bg);color:var(--warn)}
+.appr-approved{background:var(--ok-bg);color:var(--ok)}
+.appr-rejected{background:var(--bad-bg);color:var(--bad)}
+.appr-suspended{background:var(--bad-bg);color:var(--bad)}
+.tracksteps{display:flex;gap:0;margin:18px 0;flex-wrap:wrap}
+.tracksteps span{flex:1;min-width:70px;text-align:center;font-size:12px;font-weight:700;color:var(--ink3);padding-top:16px;position:relative}
+.tracksteps span::before{content:"";position:absolute;top:4px;left:50%;transform:translateX(-50%);width:11px;height:11px;border-radius:50%;background:var(--surface3);border:2px solid var(--line2)}
+.tracksteps span.done{color:#fff}
+.tracksteps span.done::before{background:var(--ok);border-color:var(--ok)}
+.notif{display:flex;gap:11px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.notif:last-child{border-bottom:0}
+</style>
+</head>
+<body>
+<div id="app"><div class="wrap"><div class="loading"><span class="spin"></span> Loading ZYN Shops…</div></div></div>
+<div class="toast" id="toast"></div>
+<div class="drawer" id="cartDrawer"><div class="drawer-bg" onclick="closeCart()"></div><div class="drawer-panel" id="cartPanel"></div></div>
+<div class="modal" id="modal"><div class="modal-bg" onclick="closeModal()"></div><div class="modal-box" id="modalBox"></div></div>
+
+<script>
+// ================= CONFIG =================
+var SB_URL = "https://wgzebogowxrqlrucjxkt.supabase.co";
+var SB_KEY = "sb_publishable_C4uU-e-st9J2JBKNuFvojg_Zc3jinfI";
+var DELIVERY_FEE = 250, FREE_OVER = 5000;
+var SUB_PRICE = 499, PAY_NAME = "Shaheen Baigum", PAY_NUMBER = "03280903042";
+var SUPER_EMAIL = "zaynfaisalzf@gmail.com";
+var PUBLIC_URL = "https://majestic-cheesecake-899882.netlify.app/";
+
+// ================= STATE =================
+var state = {
+  shops: [], productsByShop: {}, user: null, token: null,
+  myShops: [], adminShop: null, adminTab: "overview",
+  cart: {}, cartMeta: {}, cartShop: null, wishlist: {}, route: { name: "home" },
+  pendingPhotos: [], editId: null, allLoaded: false
+};
+var COMMISSION_PCT = 10;
+var TEMPLATES = [
+  { id: "luxe", num: "01", name: "LUXE", desc: "Luxury editorial. Serif type, cinematic hero, black, ivory and champagne.", accent: "#C9A86A" },
+  { id: "neo", num: "02", name: "NEO", desc: "Futuristic and bold. Black, graphite and electric accents, dynamic type.", accent: "#00E5FF" },
+  { id: "minimal", num: "03", name: "MINIMAL", desc: "Clean whitespace, soft neutrals and quiet, elegant product grids.", accent: "#18181B" },
+  { id: "editorial", num: "04", name: "EDITORIAL", desc: "High-fashion magazine. Cream, black and muted tones, image-led stories.", accent: "#9A3B26" },
+  { id: "bold", num: "05", name: "BOLD", desc: "High-impact commercial. Big type, strong promos, vibrant accents.", accent: "#FF6500" },
+  { id: "signature", num: "06", name: "SIGNATURE", desc: "Exclusive custom-brand look. Distinctive hero, refined motion, your colours.", accent: "#793BFF" }
+];
+var LIVE_SLUGS = { fiochesta: 1, zyn: 1, berlin: 1, "berlin-2": 1, zorax: 1, zoe: 1 };
+/* SINGLE SOURCE OF TRUTH for a shop's approval status. Every surface —
+   homepage listing, search, featured/trending sections, storefront
+   access, product views — reads this one function and nothing else.
+   Priority: 1) an explicit decision stored in the per-shop overlay
+   (Super Admin approve/reject/suspend, or the "pending" set at
+   registration); 2) the shop row's own approval_status value, if the
+   shops table ever gains that column and a decision was saved there;
+   3) the six shops that were already live before this approval gate
+   existed default to "approved"; 4) EVERY other shop defaults to
+   "pending" — a new registration is never published until a Super
+   Admin approves it. */
+function approvalOf(shop) {
+  if (!shop) return "pending";
+  var o = ovShop(shop.slug);
+  if (o.approval) return o.approval;
+  if (shop.approval_status) return shop.approval_status;
+  return LIVE_SLUGS[shop.slug] ? "approved" : "pending";
+}
+/* Who may see a shop that is not approved: only its own owner (signed
+   in with the shop's business email, so they can preview and finish
+   setting up) and the Super Admin. Everyone else is blocked. */
+function canViewShop(shop) {
+  if (!shop) return false;
+  if (approvalOf(shop) === "approved") return true;
+  if (isSuper()) return true;
+  return !!(state.user && (state.user.email || "").toLowerCase() === (shop.business_email || "").toLowerCase());
+}
+function designOf(shop) {
+  var o = ovShop(shop.slug), d = o.design || {};
+  return {
+    template: d.template || (shop.slug === "zyn" ? "signature" : "luxe"),
+    primary: d.primary || "", secondary: d.secondary || "",
+    font: d.font || "modern", heroTitle: d.heroTitle || o.heroTitle || "",
+    heroSubtitle: d.heroSubtitle || o.heroSubtitle || "", anim: d.anim || "fade",
+    btnStyle: d.btnStyle || "pill", cardLayout: d.cardLayout || "standard",
+    promo: d.promo || o.announcement || "", logoUrl: d.logoUrl || o.logoUrl || "",
+    bannerUrl: d.bannerUrl || o.bannerUrl || "", category: d.category || o.category || "",
+    description: d.description || o.aboutText || "", phone: d.phone || "", address: d.address || "", nav: d.nav || "",
+    sections: d.sections || ["hero", "collection", "story", "trust"]
+  };
+}
+function saveDesign(slug, design) {
+  if (!overlay.shops[slug]) overlay.shops[slug] = {};
+  overlay.shops[slug].design = design;
+  if (design.heroTitle) overlay.shops[slug].heroTitle = design.heroTitle;
+  if (design.heroSubtitle) overlay.shops[slug].heroSubtitle = design.heroSubtitle;
+  if (design.promo) overlay.shops[slug].announcement = design.promo;
+  if (design.description) overlay.shops[slug].aboutText = design.description;
+  saveOverlay();
+  /* Best-effort database save: if a design_settings column is added to
+     the shops table later, this starts persisting there automatically.
+     Today the shops table has no such column, so settings are kept in
+     the per-shop overlay above. */
+  try { sbUpdate("shops", "slug=eq." + encodeURIComponent(slug), { design_settings: design }); } catch (e) {}
+}
+function setApproval(slug, status) {
+  if (!overlay.shops[slug]) overlay.shops[slug] = {};
+  overlay.shops[slug].approval = status;
+  saveOverlay();
+  /* Best-effort database save, same pattern as saveDesign(): if an
+     approval_status column is added to the shops table later, this
+     starts persisting there automatically and approvals then apply on
+     every device. Today the shops table has no such column, so the
+     PATCH fails silently and the decision lives in the overlay above
+     (this browser only). The Super Admin panel says so openly. */
+  try { sbUpdate("shops", "slug=eq." + encodeURIComponent(slug), { approval_status: status }); } catch (e) {}
+}
+/* Platform settings (commission %, homepage announcement) — controlled
+   ONLY from the Super Admin panel. Sellers read the commission rate for
+   their own statements; they can never change it. */
+function platformSettings() {
+  var pl = overlay.platform || {};
+  return { commissionPct: Number(pl.commissionPct != null ? pl.commissionPct : COMMISSION_PCT), announcement: pl.announcement || "" };
+}
+function savePlatformSettings(patch) {
+  overlay.platform = overlay.platform || {};
+  for (var k in patch) overlay.platform[k] = patch[k];
+  saveOverlay();
+}
+/* Audit log for sensitive admin actions (approvals, suspensions,
+   payouts, platform settings). Stored with the platform overlay and
+   shown only inside the Super Admin panel. */
+function auditLog(action, detail) {
+  overlay.audit = overlay.audit || [];
+  overlay.audit.unshift({ when: new Date().toISOString(), by: state.user ? state.user.email : "", action: action, detail: detail || "" });
+  overlay.audit = overlay.audit.slice(0, 60);
+  saveOverlay();
+}
+function payoutsOf(slug) { return (overlay.payouts && overlay.payouts[slug]) || []; }
+function recordPayout(slug, amount, note) {
+  overlay.payouts = overlay.payouts || {};
+  overlay.payouts[slug] = overlay.payouts[slug] || [];
+  overlay.payouts[slug].unshift({ amount: Number(amount || 0), when: new Date().toISOString(), note: note || "COD settlement" });
+  saveOverlay();
+}
+/* Money maths for ONE shop's orders — used by the seller dashboard for
+   that shop only, and by Super Admin per-shop (never combined into a
+   number a seller can see). Cancelled orders count as refunds. */
+function shopMoney(orders) {
+  var gross = 0, refunds = 0, pending = 0, deliveredGross = 0;
+  (orders || []).forEach(function (o) {
+    var tot = Number(o.total || 0);
+    if (o.status === "Cancelled") refunds += tot;
+    else { gross += tot; if (o.status === "Delivered") deliveredGross += tot; else pending += 1; }
+  });
+  var pct = platformSettings().commissionPct;
+  var commission = Math.round(deliveredGross * pct / 100);
+  return { gross: gross, refunds: refunds, pendingCount: pending, deliveredGross: deliveredGross, commissionPct: pct, commission: commission, net: deliveredGross - commission };
+}
+
+// ================= LOCAL OVERLAY =================
+// Supabase's shops/shop_products tables have no columns for social links,
+// custom domain, hero copy or extra gallery photos. Those owner settings
+// are kept in this browser overlay, keyed by shop slug / product id, and
+// merged over the live Supabase data at render time.
+var OV_KEY = "zyn_public_overlay_v1";
+var overlay = { shops: {}, galleries: {} };
+try { var _ov = JSON.parse(localStorage.getItem(OV_KEY) || "null"); if (_ov && _ov.shops) overlay = _ov; } catch (e) {}
+if (!overlay.shops.fiochesta) overlay.shops.fiochesta = { customDomain: "fiochesta.pk", heroTitle: "Handmade Collection", heroSubtitle: "Made with heart, from Pakistan" };
+function saveOverlay() { try { localStorage.setItem(OV_KEY, JSON.stringify(overlay)); } catch (e) {} }
+saveOverlay();
+function ovShop(slug) { return overlay.shops[slug] || {}; }
+
+// ================= HELPERS =================
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+function fmt(n) { return "Rs " + Number(n || 0).toLocaleString("en-PK"); }
+function slugify(s) { return String(s || "").toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
+function toast(msg) { var t = document.getElementById("toast"); t.textContent = msg; t.classList.add("show"); setTimeout(function () { t.classList.remove("show"); }, 2800); }
+function shopAddr(slug) { return slug + ".zynshops.pk"; }
+function bagSVG(color) {
+  return '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8h14l-1.2 12.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9L5 8Z" fill="' + color + '" opacity=".9"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10" stroke="' + color + '" stroke-width="1.8"/></svg>';
+}
+
+function icoHome(){return '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>';}
+function icoGrid(){return '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>';}
+function icoSearch(){return '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';}
+function icoBag(){return '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.1 12.1a2 2 0 0 1-2 1.9H8.1a2 2 0 0 1-2-1.9L5 8Z"/><path d="M8.5 10.5V6.5a3.5 3.5 0 0 1 7 0v4"/></svg>';}
+function scrollToId(id){var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"});}
+function focusShopSearch(){scrollToId("shopTools");setTimeout(function(){var s=document.getElementById("sq");if(s)s.focus();},350);}
+var pdpState={qty:1,pid:null};
+function pdpSetQty(d){pdpState.qty=Math.max(1,Math.min(99,pdpState.qty+d));var el=document.getElementById("pdpQty");if(el)el.textContent=pdpState.qty;}
+function pdpAdd(buyNow){if(!pdpState.pid)return;if(pdpState.slug)state.cartMeta[pdpState.pid]=pdpState.slug;state.cart[pdpState.pid]=(state.cart[pdpState.pid]||0)+pdpState.qty;toast("Added to bag");refreshShopBar();closeModal();openCart();}
+function removeFromCart(pid){delete state.cart[pid];delete state.cartMeta[pid];renderCart();refreshShopBar();}
+function bottomNavShop(shop){
+  var n=cartCount();
+  return '<nav class="bottomnav"><a href="#/shop/'+esc(shop.slug)+'" class="on">'+icoHome()+'Home</a>'+
+  '<button onclick="scrollToId(\'collection\')">'+icoGrid()+'Shop</button>'+
+  '<button onclick="focusShopSearch()">'+icoSearch()+'Search</button>'+
+  '<button onclick="toggleWishFilter()">'+icoHeart()+(wishCount()?'<span class="bn-count" style="background:#FF3D68">'+wishCount()+'</span>':'')+'Saved</button>'+
+  '<button onclick="openCart()">'+icoBag()+(n?'<span class="bn-count">'+n+'</span>':'')+'Bag</button></nav>';
+}
+function bottomNavPlatform(){
+  var n=cartCount();
+  return '<nav class="bottomnav"><a href="#/" class="on">'+icoHome()+'Home</a>'+
+  '<a href="#/shop/zyn">'+icoGrid()+'Official</a>'+
+  '<a href="#/track">'+icoSearch()+'Track</a>'+
+  '<button onclick="openCart()">'+icoBag()+(n?'<span class="bn-count">'+n+'</span>':'')+'Bag</button>'+
+  '<a href="#/login">'+icoBag()+'Sell</a></nav>';
+}
+// ---- Wishlist (this session, per shop) ----
+function icoHeart(){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:19px;height:19px;vertical-align:-4px"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>';}
+function heartSVG(){return '<svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>';}
+function wishCount(){return Object.keys(state.wishlist).length;}
+function toggleWish(pid,ev){
+  if(ev)ev.stopPropagation();
+  if(state.wishlist[pid]){delete state.wishlist[pid];toast("Removed from wishlist");}
+  else{state.wishlist[pid]=1;toast("Saved to your wishlist");}
+  var els=document.querySelectorAll(".wishbtn");
+  for(var i=0;i<els.length;i++){if(els[i].getAttribute("data-pid")===String(pid))els[i].classList.toggle("on",!!state.wishlist[pid]);}
+  var lbs=document.querySelectorAll("[data-wishlabel]");
+  for(var j=0;j<lbs.length;j++){if(lbs[j].getAttribute("data-wishlabel")===String(pid))lbs[j].textContent=state.wishlist[pid]?"\u2665 Saved to Wishlist":"\u2661 Save to Wishlist";}
+  if(shopFilter.wishOnly&&state.route.name==="shop"){var s=findShop(state.route.slug);if(s)renderShopBody(s);}
+  refreshShopBar();
+}
+function toggleWishFilter(){shopFilter.wishOnly=!shopFilter.wishOnly;var s=findShop(state.route.slug);if(s){renderShopBody(s);scrollToId("collection");}}
+// ---- Share this shop (copies / shares the shop's own branded address) ----
+function shareShop(slug){
+  var shop=findShop(slug);if(!shop)return;
+  var addr="https://"+shopAddr(slug);
+  if(navigator.share){navigator.share({title:shop.name,text:shop.name+" \u2014 shop online: "+addr,url:addr}).catch(function(){});}
+  else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(addr).then(function(){toast("Shop link copied \u2014 "+shopAddr(slug));},function(){toast(shopAddr(slug));});}
+  else toast(shopAddr(slug));
+}
+// ---- Sale countdown (to midnight, only shown when the shop has deals) ----
+var cdTimerInt=null;
+function stopCountdown(){if(cdTimerInt){clearInterval(cdTimerInt);cdTimerInt=null;}}
+function startCountdown(){
+  stopCountdown();
+  if(!document.getElementById("cdTimer"))return;
+  function tick(){
+    var el=document.getElementById("cdTimer");if(!el){stopCountdown();return;}
+    var now=new Date(),end=new Date(now);end.setHours(23,59,59,999);
+    var s=Math.max(0,Math.floor((end.getTime()-now.getTime())/1000));
+    function p2(x){return (x<10?"0":"")+x;}
+    el.textContent=p2(Math.floor(s/3600))+":"+p2(Math.floor(s%3600/60))+":"+p2(s%60);
+  }
+  tick();cdTimerInt=setInterval(tick,1000);
+}
+// ---- Sticky mobile bag bar ----
+function stickyBarHTML(shop){
+  var n=cartCount();if(!n)return "";
+  return '<div class="stickybar"><div class="sb-info"><b>'+n+" item"+(n>1?"s":"")+'</b> in your bag \u00b7 Total <b>'+fmt(cartSubtotal())+'</b></div><button class="btn small" onclick="openCart()">View Bag</button></div>';
+}
+function updateStickyBar(){var el=document.getElementById("stickyBar");if(!el)return;var sh=findShop(state.cartShop);el.innerHTML=sh?stickyBarHTML(sh):"";}
+// ---- PDP gallery zoom ----
+function galToggleZoom(e){var g=e.currentTarget;g.classList.toggle("zoomed");if(!g.classList.contains("zoomed")){var img=g.querySelector("img");if(img)img.style.transformOrigin="center center";}}
+function galPan(e){var g=e.currentTarget;if(!g.classList.contains("zoomed"))return;var r=g.getBoundingClientRect();var img=g.querySelector("img");if(img)img.style.transformOrigin=((e.clientX-r.left)/r.width*100).toFixed(1)+"% "+((e.clientY-r.top)/r.height*100).toFixed(1)+"%";}
+function socialIcon(kind) {
+  if (kind === "facebook") return '<svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>';
+  if (kind === "instagram") return '<svg viewBox="0 0 24 24"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8Zm0-1.7a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm6.3-.3a1.1 1.1 0 1 1-2.3 0 1.1 1.1 0 0 1 2.3 0ZM12 4.2c-2.5 0-2.8 0-3.8.1a5 5 0 0 0-1.7.3 3.4 3.4 0 0 0-2 2 5 5 0 0 0-.3 1.7c0 1 0 1.3 0 3.8s0 2.8.1 3.8a5 5 0 0 0 .3 1.7 3.4 3.4 0 0 0 2 2 5 5 0 0 0 1.7.3c1 .1 1.3.1 3.8.1s2.8 0 3.8-.1a5 5 0 0 0 1.7-.3 3.4 3.4 0 0 0 2-2 5 5 0 0 0 .3-1.7c.1-1 .1-1.3.1-3.8s0-2.8-.1-3.8a5 5 0 0 0-.3-1.7 3.4 3.4 0 0 0-2-2 5 5 0 0 0-1.7-.3c-1-.1-1.3-.1-3.8-.1Z"/></svg>';
+  return '<svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.6a6.1 6.1 0 1 1-6.1-6.1c.3 0 .7 0 1 .1v3.2a2.9 2.9 0 1 0 1.9 2.7V3h3.2Z"/></svg>';
+}
+function socialsHTML(shop, dark) {
+  var o = ovShop(shop.slug), out = "";
+  [["facebook", "Facebook"], ["instagram", "Instagram"], ["tiktok", "TikTok"]].forEach(function (pair) {
+    var url = o[pair[0]] || shop[pair[0]];
+    if (url) out += '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + socialIcon(pair[0]) + esc(pair[1]) + "</a>";
+  });
+  return out ? '<div class="socials">' + out + "</div>" : "";
+}
+function subState(s) {
+  var now = Date.now();
+  if (s.subscription_status === "active" && s.subscription_expires_at) {
+    var left = Math.ceil((new Date(s.subscription_expires_at).getTime() - now) / 86400000);
+    if (left > 0) return { status: "active", daysLeft: left };
+    return { status: "expired", daysLeft: 0 };
+  }
+  if (s.subscription_status === "active") return { status: "active", daysLeft: 30 };
+  var start = s.trial_started_at ? new Date(s.trial_started_at).getTime() : now;
+  var tl = 30 - Math.floor((now - start) / 86400000);
+  return tl > 0 ? { status: "trial", daysLeft: tl } : { status: "expired", daysLeft: 0 };
+}
+function shopColor(slug) {
+  var map = { fiochesta: "#C2410C", zyn: "#292524", berlin: "#0F766E" };
+  if (map[slug]) return map[slug];
+  var h = 0; for (var i = 0; i < slug.length; i++) h = (h * 31 + slug.charCodeAt(i)) % 360;
+  return "hsl(" + h + ",55%,38%)";
+}
+function finalPrice(p) { var d = Number(p.discount_percent || 0); return d ? Math.round(Number(p.price) * (1 - d / 100)) : Number(p.price); }
+function productImages(p) {
+  var imgs = [];
+  if (p.image_url) imgs.push(p.image_url);
+  var g = overlay.galleries[p.id] || [];
+  g.forEach(function (u) { if (imgs.indexOf(u) === -1) imgs.push(u); });
+  return imgs.slice(0, 4);
+}
+
+// ================= SUPABASE REST =================
+function authToken() { return state.token || SB_KEY; }
+function sbHeaders(extra) {
+  var h = { "apikey": SB_KEY, "Authorization": "Bearer " + authToken(), "Content-Type": "application/json" };
+  if (extra) for (var k in extra) h[k] = extra[k];
+  return h;
+}
+function sbGet(table, query) {
+  return fetch(SB_URL + "/rest/v1/" + table + "?" + query, { headers: sbHeaders() })
+    .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+}
+function sbInsert(table, payload) {
+  return fetch(SB_URL + "/rest/v1/" + table, { method: "POST", headers: sbHeaders({ "Prefer": "return=representation" }), body: JSON.stringify(payload) })
+    .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+}
+function sbUpdate(table, matchQuery, payload) {
+  return fetch(SB_URL + "/rest/v1/" + table + "?" + matchQuery, { method: "PATCH", headers: sbHeaders({ "Prefer": "return=representation" }), body: JSON.stringify(payload) })
+    .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+}
+function sbDelete(table, matchQuery) {
+  return fetch(SB_URL + "/rest/v1/" + table + "?" + matchQuery, { method: "DELETE", headers: sbHeaders() })
+    .then(function (r) { return r.ok; }).catch(function () { return false; });
+}
+/* Order notification email — always addressed to the ordering shop's OWN
+   business email, never to any other shop or platform address. */
+function sendOrderEmail(payload) {
+  var biz = String(payload.business_email || "").trim();
+  if (!biz) return Promise.resolve(false);
+  payload.to = biz; payload.recipient = biz; payload.recipient_email = biz;
+  payload.store_email = biz; payload.notify_email = biz; payload.owner_email = biz;
+  return fetch(SB_URL + "/functions/v1/send-order-email", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Authorization": "Bearer " + SB_KEY, "apikey": SB_KEY },
+    body: JSON.stringify(payload)
+  }).then(function (r) { return r.ok; }).catch(function () { return false; });
+}
+
+// ================= SUPABASE AUTH =================
+// Passwords are verified by Supabase Auth on the server. No password is
+// ever stored in this page, in storage, or compared in client code.
+function authCall(path, body, token) {
+  var h = { "apikey": SB_KEY, "Content-Type": "application/json" };
+  if (token) h["Authorization"] = "Bearer " + token;
+  return fetch(SB_URL + "/auth/v1/" + path, { method: "POST", headers: h, body: JSON.stringify(body) })
+    .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, status: r.status, body: j }; }); })
+    .catch(function () { return { ok: false, status: 0, body: {} }; });
+}
+// NO confirmation links anywhere: accounts are created and confirmed
+// purely with a 6-digit email OTP that the user types into this page.
+// OTPs are used ONLY at sign-up (create/confirm the account) and in the
+// forgot-password flow. Sign-in is email + password only — it never
+// sends a code, shows a code screen, or holds a session back for one.
+// The /auth/v1/signup endpoint is deliberately never called, because it
+// sends a "Confirm your email address" LINK email whose redirect target
+// is the project's Site URL (which pointed at localhost:3000). Every auth
+// request below carries the public site as its redirect target, so even
+// if an email ever contains a link, it points at the public site —
+// never at localhost.
+function authPasswordCheck(email, password) {
+  // Sign-in: Supabase Auth verifies email + password on the server and
+  // the returned session is used directly — sign-in never uses an OTP.
+  return authCall("token?grant_type=password", { email: email, password: password });
+}
+function authSendOtp(email, createUser) { return authCall("otp?redirect_to=" + encodeURIComponent(PUBLIC_URL), { email: email, create_user: !!createUser, email_redirect_to: PUBLIC_URL }); }
+function authSetPassword(token, password) {
+  // After an OTP sign-up verifies, set the password the user chose on
+  // their account so future sign-ins use email + password only. Also
+  // used by the forgot-password flow to save the new password.
+  return fetch(SB_URL + "/auth/v1/user", { method: "PUT", headers: { "apikey": SB_KEY, "Authorization": "Bearer " + token, "Content-Type": "application/json" }, body: JSON.stringify({ password: password }) })
+    .then(function (r) { return { ok: r.ok }; }).catch(function () { return { ok: false }; });
+}
+function authVerifyOtp(email, code) { return authCall("verify", { email: email, token: code, type: "email" }); }
+function authFetchUser(token) {
+  return fetch(SB_URL + "/auth/v1/user", { headers: { "apikey": SB_KEY, "Authorization": "Bearer " + token } })
+    .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+}
+function authLogout() {
+  if (state.token) {
+    fetch(SB_URL + "/auth/v1/logout", { method: "POST", headers: { "apikey": SB_KEY, "Authorization": "Bearer " + state.token } }).catch(function () {});
+  }
+  state.token = null; state.user = null; state.myShops = []; state.adminShop = null;
+}
+function setSession(accessToken, user) {
+  state.token = accessToken; state.user = user;
+  state.myShops = state.shops.filter(function (s) { return (s.business_email || "").toLowerCase() === (user.email || "").toLowerCase(); });
+  if (!state.adminShop || state.myShops.indexOf(state.adminShop) === -1) state.adminShop = state.myShops[0] || null;
+}
+function isSuper() { return !!(state.user && (state.user.email || "").toLowerCase() === SUPER_EMAIL); }
+
+// ================= DATA LOADERS =================
+function loadShops() {
+  return sbGet("shops", "select=*&order=created_at.asc").then(function (rows) {
+    if (rows) state.shops = rows;
+    return state.shops;
+  });
+}
+function loadProducts(slug) {
+  return sbGet("shop_products", "select=*&shop_slug=eq." + encodeURIComponent(slug) + "&order=created_at.asc").then(function (rows) {
+    state.productsByShop[slug] = rows || [];
+    return state.productsByShop[slug];
+  });
+}
+function loadOrders(slug) {
+  return sbGet("shop_orders", "select=*&shop_slug=eq." + encodeURIComponent(slug) + "&order=created_at.desc").then(function (rows) { return rows || []; });
+}
+function findShop(slug) {
+  for (var i = 0; i < state.shops.length; i++) if (state.shops[i].slug === slug) return state.shops[i];
+  return null;
+}
+
+// ================= CHROME =================
+function platformBar(active) {
+  var right = "";
+  var n = cartCount();
+  if (state.user) {
+    right = '<a href="#/admin">My Dashboard</a><button onclick="doLogout()">Log out</button>';
+  } else {
+    right = '<a href="#/login">Sign In</a><a href="#/login?mode=signup" class="btn small navcta" style="background:var(--accent);color:#fff">Sell on ZYN</a>';
+  }
+  return '<div class="topbar"><div class="wrap topbar-in">' +
+    '<a class="logo" href="#/"><span class="zyn">ZYN</span><small>ONE MARKETPLACE · ENDLESS POSSIBILITIES</small></a>' +
+    '<nav class="nav"><a href="#/">Marketplace</a><a href="#/shop/zyn">ZYN Official</a><a href="#/track" class="hidelink">Track Order</a><button style="position:relative" onclick="openCart()">Bag' + (n ? '<span class="bagcount" style="position:absolute;top:-5px;right:-5px;background:var(--purple);color:#fff;font-size:11px;font-weight:800;min-width:21px;height:21px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid var(--bg)">' + n + "</span>" : "") + "</button>" + right + "</nav></div></div>";
+}
+/* Customer storefront chrome: shop branding + cart ONLY.
+   No owner login, no admin links, nothing owner-facing — by design. */
+/* INDEPENDENT SHOP WEBSITE CHROME — this is the shop's OWN website
+   header: its logo, its name, its own menu. No marketplace navigation,
+   no other shops, no platform branding appears here. The only platform
+   trace on a storefront is the discreet footer credit in shopFoot(). */
+function shopNavGo(slug, label) {
+  var shop = findShop(slug); if (!shop) return;
+  var l = String(label || "").toLowerCase();
+  if (l.indexOf("about") !== -1) { scrollToId("about"); return; }
+  if (l.indexOf("contact") !== -1) { scrollToId("contact"); return; }
+  if (l.indexOf("new") !== -1 || l.indexOf("arrival") !== -1) { shopFilter.cat = "All"; shopFilter.sort = "newest"; shopFilter.wishOnly = false; renderShopBody(shop); scrollToId("collection"); return; }
+  if (l.indexOf("offer") !== -1 || l.indexOf("sale") !== -1 || l.indexOf("deal") !== -1) { shopFilter.cat = "All"; shopFilter.sort = "featured"; renderShopBody(shop); scrollToId("collection"); return; }
+  var prods = state.productsByShop[slug] || [];
+  var match = null;
+  prods.forEach(function (pr) { if (pr.category && pr.category.toLowerCase() === l) match = pr.category; });
+  shopFilter.cat = match || "All"; shopFilter.wishOnly = false;
+  renderShopBody(shop); scrollToId("collection");
+}
+function shopBar(shop) {
+  var n = cartCount();
+  var dz = designOf(shop);
+  var logo = dz.logoUrl ? '<img src="' + esc(dz.logoUrl) + '" alt="" style="width:38px;height:38px;border-radius:11px;object-fit:cover;vertical-align:-11px;margin-right:9px">' : "";
+  var labels = dz.nav ? dz.nav.split(",").map(function (x) { return x.trim(); }).filter(Boolean) : [];
+  if (!labels.length) {
+    var catsSeen = [];
+    (state.productsByShop[shop.slug] || []).forEach(function (pr) { if (pr.category && catsSeen.indexOf(pr.category) === -1) catsSeen.push(pr.category); });
+    labels = ["Home"].concat(catsSeen.slice(0, 3)).concat(["New Arrivals", "About Us", "Contact"]);
+  }
+  var navItems = labels.map(function (lb, i) {
+    if (i === 0 && lb.toLowerCase() === "home") return '<a href="#/shop/' + esc(shop.slug) + '" class="hidelink">' + esc(lb) + "</a>";
+    return '<button class="hidelink" onclick="shopNavGo(\'' + shop.slug + "','" + esc(lb).replace(/'/g, "\\'") + '\')">' + esc(lb) + "</button>";
+  }).join("");
+  return '<div class="topbar"><div class="wrap topbar-in">' +
+    '<a class="shoplogo" href="#/shop/' + esc(shop.slug) + '">' + logo + esc(shop.name) + "<small>" + esc(shop.tagline || shopAddr(shop.slug)) + "</small></a>" +
+    '<nav class="nav">' + navItems +
+    '<button class="hidelink" onclick="focusShopSearch()" aria-label="Search">Search</button>' +
+    '<button class="hidelink" onclick="shareShop(\'' + shop.slug + '\')">Share</button>' +
+    '<button style="position:relative" onclick="toggleWishFilter()" aria-label="Wishlist">' + icoHeart() + (wishCount() ? '<span class="bagcount" style="background:#FF3D68">' + wishCount() + "</span>" : "") + '</button>' +
+    '<button class="bagbtn" onclick="openCart()">Bag' + (n ? '<span class="bagcount">' + n + "</span>" : "") + "</button></nav></div></div>";
+}
+function platformFoot() {
+  return '<footer class="foot"><div class="wrap"><div class="foot-grid">' +
+    '<div><a class="logo" href="#/"><span class="zyn">ZYN</span></a><p style="margin:12px 0 0;max-width:320px;line-height:1.65">One Marketplace. Endless Possibilities. Independent Pakistani shops with their own brands, storefronts and products — one cart, one checkout, Cash on Delivery.</p></div>' +
+    '<div><h4>Marketplace</h4><ul><li><a href="#/shop/zyn">ZYN Official Store</a></li><li><a href="#/">All Shops</a></li><li><a href="#/track">Track Your Order</a></li><li><a href="#/shop/fiochesta">Fiochesta</a></li></ul></div>' +
+    '<div><h4>Sell on ZYN</h4><ul><li><a href="#/login?mode=signup">Open Your Shop</a></li><li><a href="#/login">Seller Login</a></li><li>30-day free trial</li><li>' + fmt(SUB_PRICE) + '/month after trial</li><li>' + COMMISSION_PCT + '% marketplace commission on sales</li></ul></div>' +
+    '<div><h4>Support</h4><ul><li>Cash on Delivery nationwide</li><li>Free delivery over ' + fmt(FREE_OVER) + ' per shop</li><li>Every order goes directly to its own shop</li><li>Super Admin: ' + esc(SUPER_EMAIL) + '</li></ul></div>' +
+    '</div><div class="foot-bottom"><span>© ' + new Date().getFullYear() + ' ZYN. All rights reserved.</span><span>One Marketplace. Endless Possibilities.</span></div></div></footer>' + bottomNavPlatform();
+}
+function shopFoot(shop) {
+  var o = ovShop(shop.slug);
+  return '<footer class="foot"><div class="wrap"><div class="foot-grid">' +
+    '<div><div class="shoplogo" style="font-size:24px">' + esc(shop.name) + '</div><p style="margin:12px 0 0;max-width:300px;line-height:1.65">' + esc(o.aboutText || shop.tagline || "Crafted With Love, Made in Pakistan.") + '</p>' + socialsHTML(shop) + '</div>' +
+    '<div><h4>Shop</h4><ul><li><a href="#/shop/' + esc(shop.slug) + '">All Products</a></li><li><button style="background:none;border:0;color:var(--ink2);cursor:pointer;padding:0;font:inherit" onclick="scrollToId(\'cats\')">Categories</button></li><li><button style="background:none;border:0;color:var(--ink2);cursor:pointer;padding:0;font:inherit" onclick="openCart()">Shopping Bag</button></li></ul></div>' +
+    '<div><h4>Customer Care</h4><ul><li>Cash on Delivery</li><li>Free delivery over ' + fmt(FREE_OVER) + '</li><li>Delivery in 2–5 working days</li><li>Check your item on arrival</li></ul></div>' +
+    '<div><h4>Contact</h4><ul>' + (shop.business_email ? '<li>' + esc(shop.business_email) + '</li>' : '') + (shop.whatsapp ? '<li>WhatsApp ' + esc(shop.whatsapp) + '</li>' : '') + (o.contactInfo ? '<li>' + esc(o.contactInfo) + '</li>' : '') + '<li>' + esc(shopAddr(shop.slug)) + '</li>' + (o.customDomain ? '<li>' + esc(o.customDomain) + '</li>' : '') + '</ul></div>' +
+    '</div>' + (o.footerText ? '<p style="margin:22px 0 0">' + esc(o.footerText) + '</p>' : '') +
+    '<div class="foot-bottom"><span>© ' + new Date().getFullYear() + ' ' + esc(shop.name) + '. All rights reserved.</span><span>Powered by <a href="#/">ZYN</a> · Crafted With Love, Made in Pakistan</span></div></div></footer>' + bottomNavShop(shop);
+}
+// ================= LANDING =================
+function loadAllProducts() {
+  var approved = state.shops.filter(function (s) { return approvalOf(s) === "approved"; });
+  return Promise.all(approved.map(function (s) { return state.productsByShop[s.slug] ? Promise.resolve() : loadProducts(s.slug); })).then(function () { state.allLoaded = true; });
+}
+function allProductsFlat() {
+  var out = [];
+  state.shops.forEach(function (s) {
+    if (approvalOf(s) !== "approved") return;
+    (state.productsByShop[s.slug] || []).forEach(function (p) { if (p.active !== false) out.push({ p: p, shop: s }); });
+  });
+  return out;
+}
+function mktCard(item) {
+  var p = item.p, shop = item.shop, imgs = productImages(p), fp = finalPrice(p), d = Number(p.discount_percent || 0), inStock = Number(p.stock) > 0;
+  var img = imgs.length ? '<img src="' + esc(imgs[0]) + '" alt="' + esc(p.name) + '" loading="lazy">' : '<div class="ph-fallback">' + bagSVG("#A78BFA") + "</div>";
+  return '<div class="pcard"><div class="pimg" onclick="openProduct(\'' + shop.slug + "','" + p.id + '\')">' + (d ? '<span class="offbadge">-' + d + '% OFF</span>' : "") + '<button class="wishbtn' + (state.wishlist[p.id] ? " on" : "") + '" data-pid="' + p.id + '" onclick="toggleWish(\'' + p.id + '\',event)" aria-label="Save to wishlist">' + heartSVG() + "</button>" + (!inStock ? '<span class="soldout"><span>Sold Out</span></span>' : "") + img + '<button class="quickview" onclick="event.stopPropagation();quickView(\'' + shop.slug + "','" + p.id + '\')">Quick View</button></div>' +
+    '<div class="pbody"><span class="cat">' + esc(p.category || "") + '</span><h3>' + esc(p.name) + '</h3><span class="shopname">by <a href="#/shop/' + esc(shop.slug) + '" onclick="event.stopPropagation()">' + esc(shop.name) + (shop.slug === "zyn" ? " ★ Official" : "") + '</a></span>' +
+    '<div class="price">' + (d ? "<s>" + fmt(p.price) + "</s>" : "") + fmt(fp) + (d ? ' <span class="savepill">Save ' + fmt(Number(p.price) - fp) + "</span>" : "") + "</div>" +
+    (inStock ? '<div style="display:flex;gap:8px;margin-top:10px"><button class="btn small" style="flex:1" onclick="addToCartMkt(\'' + shop.slug + "','" + p.id + '\')">Add to Bag</button><button class="btn small ghost" onclick="openProduct(\'' + shop.slug + "','" + p.id + '\')">View</button></div>' : '<span class="pill bad" style="align-self:flex-start;margin-top:6px">Out of stock</span>') +
+    "</div></div>";
+}
+function addToCartMkt(slug, pid) {
+  state.cartMeta[pid] = slug;
+  if (!state.productsByShop[slug]) { loadProducts(slug).then(function () { addToCart(pid); }); return; }
+  addToCart(pid);
+}
+var mktFilter = { q: "", cat: "All" };
+function mktSearchGo() { var el = document.getElementById("mktQ"); if (el) mktFilter.q = el.value; viewHome(true); setTimeout(function () { var s = document.getElementById("results"); if (s) s.scrollIntoView({ behavior: "smooth" }); }, 60); }
+function viewHome(keepSearch) {
+  if (!keepSearch) mktFilter = { q: "", cat: "All" };
+  var appEl = document.getElementById("app");
+  if (!state.allLoaded) {
+    appEl.innerHTML = platformBar() + '<div class="wrap"><div class="hero platform-hero mkt-hero"><div class="hero-eyebrow">ZYN Marketplace</div><h1>One Marketplace.<br>Endless <span style="color:var(--accent2)">Possibilities.</span></h1><p>Loading shops and products from independent sellers across Pakistan…</p></div><div class="skelgrid">' + '<div class="skel"><div class="si"></div><div class="sl"></div><div class="sl short"></div></div>'.repeat(4) + "</div></div>" + platformFoot();
+    loadAllProducts().then(function () { if (state.route.name === "home") viewHome(true); });
+    return;
+  }
+  var flat = allProductsFlat();
+  var approvedShops = state.shops.filter(function (s) { return approvalOf(s) === "approved"; });
+  var sortedShops = approvedShops.slice().sort(function (a, b) { var fa = (overlay.featured && overlay.featured[a.slug]) ? 0 : 1, fb = (overlay.featured && overlay.featured[b.slug]) ? 0 : 1; if (fa !== fb) return fa - fb; return (a.slug === "zyn" ? -1 : 0) - (b.slug === "zyn" ? -1 : 0); });
+  var catsMap = {};
+  flat.forEach(function (it) { var c = it.p.category || "Other"; catsMap[c] = (catsMap[c] || 0) + 1; });
+  var catNames = Object.keys(catsMap).sort();
+  var q = (mktFilter.q || "").toLowerCase();
+  var results = flat.filter(function (it) {
+    var okCat = mktFilter.cat === "All" || (it.p.category || "Other") === mktFilter.cat;
+    var okQ = !q || (it.p.name || "").toLowerCase().indexOf(q) !== -1 || (it.shop.name || "").toLowerCase().indexOf(q) !== -1 || (it.p.category || "").toLowerCase().indexOf(q) !== -1;
+    return okCat && okQ;
+  });
+  var shopMatches = q ? approvedShops.filter(function (s) { return (s.name || "").toLowerCase().indexOf(q) !== -1 || (s.tagline || "").toLowerCase().indexOf(q) !== -1; }) : [];
+  var trending = flat.slice().sort(function (a, b) { return Number(b.p.discount_percent || 0) - Number(a.p.discount_percent || 0) || Number(b.p.price || 0) - Number(a.p.price || 0); }).slice(0, 4);
+  var newest = flat.slice().sort(function (a, b) { return new Date(b.p.created_at || 0) - new Date(a.p.created_at || 0); }).slice(0, 4);
+  var deals = flat.filter(function (it) { return Number(it.p.discount_percent || 0) > 0; }).slice(0, 4);
+  var best = flat.slice().sort(function (a, b) { return Number(a.p.price || 0) - Number(b.p.price || 0); }).slice(0, 4);
+  var reco = state.user ? flat.filter(function (it) { return state.myShops.indexOf(it.shop) === -1; }).slice(0, 4) : flat.slice(4, 8).length ? flat.slice(4, 8) : flat.slice(0, 4);
+  function shopCard(s) {
+    var d = designOf(s), prods = state.productsByShop[s.slug] || [];
+    var banner = d.bannerUrl || (prods.length && productImages(prods[0]).length ? productImages(prods[0])[0] : "");
+    var logo = d.logoUrl ? '<img src="' + esc(d.logoUrl) + '" alt="" style="width:42px;height:42px;border-radius:12px;object-fit:cover">' : '<span style="width:42px;height:42px;border-radius:12px;background:' + shopColor(s.slug) + ';display:inline-flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:19px">' + esc((s.name || "S").charAt(0).toUpperCase()) + "</span>";
+    return '<div class="shopcard"><div class="sbanner">' + (banner ? '<img src="' + esc(banner) + '" alt="" loading="lazy">' : '<div style="height:100%;background:linear-gradient(120deg,var(--surface3),var(--surface2))"></div>') + (s.slug === "zyn" ? '<span class="official" style="position:absolute;top:10px;left:10px">★ ZYN Official Store</span>' : "") + '</div><div class="sbody"><div style="display:flex;align-items:center;gap:10px">' + logo + '<div><b style="font-size:16.5px">' + esc(s.name) + '</b><br><span style="font-size:12.5px;color:var(--ink2)">' + esc(shopAddr(s.slug)) + " · " + prods.length + ' products</span></div></div>' +
+      '<p style="margin:0;color:var(--ink2);font-size:14px;line-height:1.55">' + esc(d.description || d.heroSubtitle || s.tagline || "Independent shop on ZYN.") + '</p>' +
+      '<div style="margin-top:auto;display:flex;gap:8px;flex-wrap:wrap"><a class="btn small" href="#/shop/' + esc(s.slug) + '">Visit Storefront</a><button class="btn small ghost" onclick="shareShop(\'' + s.slug + '\')">Share</button></div></div></div>';
+  }
+  var searching = !!(q || mktFilter.cat !== "All");
+  appEl.innerHTML = platformBar() +
+    '<div class="wrap">' +
+    (platformSettings().announcement ? '<div class="announce">' + esc(platformSettings().announcement) + "</div>" : "") +
+    '<div class="hero platform-hero mkt-hero"><div class="hero-eyebrow">ZYN · One Marketplace. Endless Possibilities.</div><h1>One Marketplace.<br>Endless <span style="color:var(--accent2)">Possibilities.</span></h1>' +
+    "<p>Shop premium products from independent Pakistani brands — every seller with their own storefront, their own identity, and Cash on Delivery to your door. Add products from different shops to one bag and check out once.</p>" +
+    '<div class="mkt-search"><input id="mktQ" type="search" placeholder="Search products, shops and categories…" value="' + esc(mktFilter.q) + '" onkeydown="if(event.key===\'Enter\')mktSearchGo()"><button class="btn" onclick="mktSearchGo()">Search</button></div>' +
+    '<div class="hero-cta"><a class="btn dark" href="#/shop/zyn">★ Shop ZYN Official</a><a class="btn ghost" href="#/login?mode=signup">Open Your Shop — 30 Days Free</a></div>' +
+    '<div class="trustrow"><span>Cash on Delivery</span><span>' + approvedShops.length + ' independent shops</span><span>' + flat.length + ' live products</span><span>Free delivery over ' + fmt(FREE_OVER) + ' per shop</span></div></div>' +
+    '<section style="padding-top:6px"><div class="eyebrow">Browse</div><h2 class="sec">Shop by category</h2><div class="catgrid">' +
+    catNames.map(function (c) { return '<button class="catcard" onclick="mktFilter.cat=\'' + esc(c) + '\';mktFilter.q=\'\';viewHome(true);setTimeout(function(){var s=document.getElementById(\'results\');if(s)s.scrollIntoView({behavior:\'smooth\'})},60)"><span>' + catsMap[c] + ' products</span><b>' + esc(c) + '</b></button>'; }).join("") +
+    "</div></section>" +
+    (searching ? '<section id="results"><div class="eyebrow">Search results</div><h2 class="sec">' + results.length + ' result' + (results.length === 1 ? "" : "s") + (q ? ' for “' + esc(mktFilter.q) + '”' : "") + '</h2>' +
+      (shopMatches.length ? '<p class="sub" style="margin-bottom:12px">Shops: ' + shopMatches.map(function (s) { return '<a href="#/shop/' + esc(s.slug) + '">' + esc(s.name) + "</a>"; }).join(" · ") + "</p>" : "") +
+      '<div class="chips">' + ["All"].concat(catNames).map(function (c) { return '<button class="chip' + (mktFilter.cat === c ? " active" : "") + '" onclick="mktFilter.cat=\'' + esc(c) + '\';viewHome(true)">' + esc(c) + "</button>"; }).join("") + '<button class="chip" onclick="mktFilter={q:\'\',cat:\'All\'};viewHome(true)">Clear</button></div>' +
+      (results.length ? '<div class="hscroll">' + results.map(mktCard).join("") + "</div>" : '<div class="card">Nothing matches yet. Try another product, shop or category name.</div>') + "</section>" : "") +
+    '<section><div class="eyebrow">Flagship</div><h2 class="sec">Featured shops</h2><p class="sub">ZYN Official leads the marketplace — followed by independent brands, each with a storefront of its own.</p><div class="shopgrid">' + sortedShops.map(shopCard).join("") + "</div></section>" +
+    (trending.length ? '<section><div class="eyebrow">Right now</div><h2 class="sec">Trending products</h2><div class="hscroll">' + trending.map(mktCard).join("") + "</div></section>" : "") +
+    (deals.length ? '<section><div class="eyebrow">Save more</div><h2 class="sec">Special offers &amp; discounts</h2><div class="hscroll">' + deals.map(mktCard).join("") + "</div></section>" : "") +
+    (newest.length ? '<section><div class="eyebrow">Just landed</div><h2 class="sec">New arrivals</h2><div class="hscroll">' + newest.map(mktCard).join("") + "</div></section>" : "") +
+    (best.length ? '<section><div class="eyebrow">Loved on ZYN</div><h2 class="sec">Best value picks</h2><div class="hscroll">' + best.map(mktCard).join("") + "</div></section>" : "") +
+    (reco.length ? '<section><div class="eyebrow">For you</div><h2 class="sec">Recommended for you</h2><div class="hscroll">' + reco.map(mktCard).join("") + "</div></section>" : "") +
+    '<section><h2 class="sec">Sell on ZYN</h2><p class="sub">Create your shop, pick one of six premium store designs, customise every colour and word — and start taking Cash on Delivery orders today.</p><div class="feat">' +
+    '<div class="card"><h3>Your own brand</h3><p>A unique shop name, username and permanent address — yourshop.zynshops.pk — with your logo, banner and story front and centre.</p></div>' +
+    '<div class="card"><h3>Design Studio</h3><p>LUXE, NEO, MINIMAL, EDITORIAL, BOLD or SIGNATURE — six real storefront designs with live preview using your own products.</p></div>' +
+    '<div class="card"><h3>Orders reach you</h3><p>Every order is emailed to your own business email only. Multi-shop checkouts split automatically — you see only your part.</p></div>' +
+    '<div class="card"><h3>Simple pricing</h3><p>30 days free, then ' + fmt(SUB_PRICE) + '/month via Easypaisa, plus ' + COMMISSION_PCT + '% commission on completed sales. COD stays yours.</p></div>' +
+    "</div></section>" +
+    "</div>" + platformFoot();
+  armReveal();
+}
+
+// ================= STOREFRONT (customers only) =================
+var shopFilter = { q: "", cat: "All", sort: "featured", wishOnly: false };
+function viewShop(slug) {
+  var shop = findShop(slug);
+  if (!shop) { document.getElementById("app").innerHTML = platformBar() + '<div class="wrap"><div class="loading">Shop not found. <a href="#/">Back to ZYN</a></div></div>' + platformFoot(); return; }
+  var appr = approvalOf(shop);
+  if (!canViewShop(shop)) {
+    var gateMsg = appr === "pending"
+      ? "<b>Pending approval.</b> This shop has registered on ZYN and is waiting for review by the platform admin. It is not published yet — once it is approved, its storefront will open here automatically."
+      : appr === "suspended"
+        ? "<b>This shop is suspended.</b> It is not available to customers right now."
+        : "<b>This shop is not published.</b> Its application was not approved, so it does not appear on the marketplace.";
+    document.getElementById("app").innerHTML = platformBar() + '<div class="wrap"><div class="authbox"><div class="card" style="text-align:center"><h2 style="margin:0 0 6px">' + esc(shop.name) + '</h2><p style="color:var(--ink2)">' + gateMsg + '</p><a class="btn" href="#/">Back to Marketplace</a></div></div></div>' + platformFoot();
+    return;
+  }
+  state.cartShop = slug;
+  var app = document.getElementById("app");
+  app.innerHTML = shopBar(shop) + '<div class="wrap" id="shopBody"><div class="hero shop-hero"><div class="hero-eyebrow">' + esc(shop.tagline || "Welcome") + '</div><h1>' + esc(shop.name) + '</h1><p>Loading the collection\u2026</p></div><div class="skelgrid">' + '<div class="skel"><div class="si"></div><div class="sl"></div><div class="sl short"></div></div>'.repeat(4) + "</div></div>" + bottomNavShop(shop);
+  loadProducts(slug).then(function () { renderShopBody(shop); });
+}
+function renderShopBody(shop) {
+  var body = document.getElementById("shopBody"); if (!body) return;
+  var o = ovShop(shop.slug);
+  var products = (state.productsByShop[shop.slug] || []).filter(function (p) { return p.active !== false; });
+  var cats = ["All"]; ["Women","Kids","Men"].forEach(function(c){ if(products.some(function(p){return p.category===c;})) cats.push(c); }); products.forEach(function (p) { if (p.category && cats.indexOf(p.category) === -1) cats.push(p.category); });
+  var shown = products.filter(function (p) {
+    var okCat = shopFilter.cat === "All" || p.category === shopFilter.cat;
+    var okQ = !shopFilter.q || (p.name || "").toLowerCase().indexOf(shopFilter.q.toLowerCase()) !== -1;
+    return okCat && okQ;
+  });
+  if (shopFilter.wishOnly) shown = shown.filter(function (p) { return state.wishlist[p.id]; });
+  if (shopFilter.sort === "price-asc") shown.sort(function (a, b) { return finalPrice(a) - finalPrice(b); });
+  else if (shopFilter.sort === "price-desc") shown.sort(function (a, b) { return finalPrice(b) - finalPrice(a); });
+  else if (shopFilter.sort === "name") shown.sort(function (a, b) { return String(a.name || "").localeCompare(String(b.name || "")); });
+  else if (shopFilter.sort === "newest") shown.sort(function (a, b) { return new Date(b.created_at || 0) - new Date(a.created_at || 0); });
+  var deals = products.filter(function (p) { return Number(p.discount_percent || 0) > 0; });
+  var maxOff = deals.length ? Math.max.apply(null, deals.map(function (p) { return Number(p.discount_percent || 0); })) : 0;
+  var cdHTML = deals.length ? '<div class="countdown"><span>Limited-time sale \u00b7 up to ' + maxOff + '% OFF</span><span>Ends in</span><b id="cdTimer">--:--:--</b></div>' : "";
+  var suggestHTML = "";
+  if (shopFilter.q) {
+    var sm = products.filter(function (p) { return (p.name || "").toLowerCase().indexOf(shopFilter.q.toLowerCase()) !== -1; }).slice(0, 5);
+    if (sm.length) suggestHTML = '<div class="suggest">' + sm.map(function (p) {
+      var si = productImages(p);
+      return '<button onclick="openProduct(\'' + shop.slug + "','" + p.id + '\')">' + (si.length ? '<img src="' + esc(si[0]) + '" alt="">' : "") + '<span class="sg-n">' + esc(p.name) + '</span><span class="sg-p">' + fmt(finalPrice(p)) + "</span></button>";
+    }).join("") + "</div>";
+  }
+  var dz = designOf(shop);
+  var heroTitle = dz.heroTitle || shop.name;
+  var heroSub = dz.heroSubtitle || shop.tagline || "";
+  var heroImg = dz.bannerUrl || "";
+  if (!heroImg) for (var hi = 0; hi < products.length; hi++) { var him = productImages(products[hi]); if (him.length) { heroImg = him[0]; break; } }
+  var logoHTML = dz.logoUrl ? '<img src="' + esc(dz.logoUrl) + '" alt="' + esc(shop.name) + ' logo" style="width:54px;height:54px;border-radius:14px;object-fit:cover;border:2px solid rgba(255,255,255,.35)">' : "";
+  var cards = shown.map(function (p) {
+    var imgs = productImages(p);
+    var fp = finalPrice(p), d = Number(p.discount_percent || 0);
+    var inStock = Number(p.stock) > 0;
+    var img = imgs.length ? '<img src="' + esc(imgs[0]) + '" alt="' + esc(p.name) + '" loading="lazy">' : '<div class="ph-fallback">' + bagSVG("#A78BFA") + "</div>";
+    return '<div class="pcard"><div class="pimg" onclick="openProduct(\'' + shop.slug + "','" + p.id + '\')">' + (d ? '<span class="offbadge">-' + d + '% OFF</span>' : "") + '<button class="wishbtn' + (state.wishlist[p.id] ? " on" : "") + '" data-pid="' + p.id + '" onclick="toggleWish(\'' + p.id + '\',event)" aria-label="Save ' + esc(p.name) + ' to wishlist">' + heartSVG() + "</button>" + (!inStock ? '<span class="soldout"><span>Sold Out</span></span>' : "") + img + '<button class="quickview" onclick="event.stopPropagation();quickView(\'' + shop.slug + "','" + p.id + '\')">Quick View</button></div>' +
+      '<div class="pbody"><span class="cat">' + esc(p.category || "") + "</span><h3>" + esc(p.name) + "</h3>" +
+      '<div class="price">' + (d ? "<s>" + fmt(p.price) + "</s>" : "") + fmt(fp) + (d ? ' <span class="savepill">Save ' + fmt(Number(p.price) - fp) + "</span>" : "") + "</div>" +
+      (!inStock ? '<span class="pill bad" style="align-self:flex-start;margin-top:6px">Out of stock</span>' :
+        '<div style="display:flex;gap:8px;margin-top:10px"><button class="btn small" style="flex:1" onclick="addToCartMkt(\'' + shop.slug + "','" + p.id + '\')">Add to Bag</button><button class="btn small ghost" onclick="openProduct(\'' + shop.slug + "','" + p.id + '\')">View</button></div>') +
+      "</div></div>";
+  }).join("");
+  body.innerHTML = '<div class="tplwrap tpl-' + esc(dz.template) + '" style="' + (dz.primary ? "--taccent:" + esc(dz.primary) + ";" : "") + '">' +
+    (dz.promo || o.announcement ? '<div class="announce">' + esc(dz.promo || o.announcement) + "</div>" : "") +
+    '<div class="hero shop-hero">' + (heroImg ? '<img class="hero-img" src="' + esc(heroImg) + '" alt="">' : "") +
+    (logoHTML ? '<div style="margin-bottom:12px">' + logoHTML + "</div>" : "") +
+    '<div class="hero-eyebrow">' + esc(shop.tagline || shop.name) + (shop.slug === "zyn" ? ' · ★ ZYN Official Store' : ' · on ZYN Marketplace') + "</div>" +
+    "<h1>" + esc(heroTitle) + "</h1>" + (heroSub && heroSub !== shop.tagline ? "<p>" + esc(heroSub) + "</p>" : "") +
+    (dz.category ? '<p style="font-weight:700">' + esc(dz.category) + "</p>" : "") +
+    '<div class="hero-cta"><button class="btn" onclick="scrollToId(\'collection\')">Shop Collection</button><button class="btn ghost" onclick="shareShop(\'' + shop.slug + '\')">Share Shop</button></div>' +
+    '<div class="trustrow"><span>Cash on Delivery</span><span>Free delivery over ' + fmt(FREE_OVER) + '</span><span>' + products.length + ' products</span></div>' + cdHTML +
+    '<span class="addr">' + esc(shopAddr(shop.slug)) + (o.customDomain ? " · " + esc(o.customDomain) : "") + "</span>" +
+    socialsHTML(shop) + "</div>" +
+    '<div style="position:relative;margin:20px 0 14px"><div class="searchbar" id="shopTools" style="margin:0"><input id="sq" type="search" placeholder="Search ' + esc(shop.name) + '…" value="' + esc(shopFilter.q) + '" oninput="shopFilter.q=this.value;renderShopBody(findShop(\'' + shop.slug + '\'))"><button class="btn ghost" onclick="document.getElementById(\'sq\').focus()">Search</button></div>' + suggestHTML + "</div>" +
+    '<div class="toolsrow"><div class="chips" id="cats">' + cats.map(function (c) { return '<button class="chip' + (shopFilter.cat === c ? " active" : "") + '" onclick="shopFilter.cat=\'' + esc(c) + '\';renderShopBody(findShop(\'' + shop.slug + '\'))">' + esc(c) + "</button>"; }).join("") + '<button class="chip' + (shopFilter.wishOnly ? " active" : "") + '" onclick="toggleWishFilter()">Saved Items' + (wishCount() ? " (" + wishCount() + ")" : "") + '</button></div>' +
+    '<select aria-label="Sort products" onchange="shopFilter.sort=this.value;renderShopBody(findShop(\'' + shop.slug + '\'))">' + [["featured", "Sort: Featured"], ["price-asc", "Price: Low to High"], ["price-desc", "Price: High to Low"], ["name", "Name A\u2013Z"], ["newest", "Newest First"]].map(function (o2) { return '<option value="' + o2[0] + '"' + (shopFilter.sort === o2[0] ? " selected" : "") + ">" + o2[1] + "</option>"; }).join("") + "</select></div>" +
+    '<div id="collection"><div class="eyebrow">The Collection</div><h2 class="sec">' + esc(o.collectionTitle || "Shop " + shop.name) + '</h2><p class="sub">' + shown.length + " of " + products.length + ' products · Real photos and real prices, exactly as listed by the shop.</p></div>' +
+    (shown.length ? '<div class="grid">' + cards + "</div>" : '<div class="card">' + (shopFilter.wishOnly ? "No saved items yet. Tap the heart on any product to save it here." : "No products match your search. Try another word or category.") + "</div>") +
+    '<section style="padding-bottom:0"><div class="trustgrid">' +
+    '<div class="tcard"><div class="tic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.6"/></svg></div><div><h4>Cash on Delivery</h4><p>Pay in cash when your parcel arrives \u2014 no advance payment, no card needed.</p></div></div>' +
+    '<div class="tcard"><div class="tic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18.5" r="1.8"/><circle cx="17" cy="18.5" r="1.8"/></svg></div><div><h4>Free Delivery</h4><p>Free delivery on every order over ' + fmt(FREE_OVER) + ', anywhere in Pakistan.</p></div></div>' +
+    '<div class="tcard"><div class="tic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></div><div><h4>Easy Returns</h4><p>Check your item on arrival \u2014 if something is wrong, contact the shop and it will be sorted.</p></div></div>' +
+    "</div></section>" +
+    '<section id="about"><div class="card"><div class="eyebrow">Our Story</div><h2 class="sec" style="font-size:22px">About ' + esc(shop.name) + '</h2><p style="margin:0;color:var(--ink2);white-space:pre-wrap;line-height:1.7">' + esc(o.aboutText || shop.tagline || "Crafted With Love, Made in Pakistan.") + '</p><p style="margin:14px 0 0;color:var(--ink2)"><b style="color:#fff">Shop address</b> \u00b7 ' + esc(shopAddr(shop.slug)) + (o.customDomain ? " \u00b7 " + esc(o.customDomain) : "") + ' \u00b7 ' + products.length + ' products \u00b7 Cash on Delivery nationwide</p>' + socialsHTML(shop) + "</div></section>" +
+    '<section id="contact" style="padding-top:0"><div class="card"><div class="eyebrow">Get in Touch</div><h2 class="sec" style="font-size:22px">Contact ' + esc(shop.name) + '</h2><div class="two"><div><p style="margin:0;color:var(--ink2);line-height:1.8">' + ((dz.phone || shop.whatsapp) ? '<b style="color:#fff">Phone / WhatsApp</b> · ' + esc(dz.phone || shop.whatsapp) + '<br>' : '') + (shop.business_email ? '<b style="color:#fff">Email</b> · ' + esc(shop.business_email) + '<br>' : '') + (dz.address ? '<b style="color:#fff">Address</b> · ' + esc(dz.address) + '<br>' : '') + '<b style="color:#fff">Shop online</b> · ' + esc(shopAddr(shop.slug)) + (o.customDomain ? ' · ' + esc(o.customDomain) : '') + '</p>' + socialsHTML(shop) + '</div><div>' + (shop.whatsapp ? '<a class="btn" target="_blank" rel="noopener" href="https://wa.me/' + esc(String(shop.whatsapp).replace(/[^0-9]/g, "").replace(/^0/, "92")) + '?text=' + encodeURIComponent("Assalam-o-Alaikum! I have a question about " + shop.name + ".") + '">Message on WhatsApp</a>' : '') + '<p class="hint" style="margin-top:12px">Orders placed here are prepared and delivered by ' + esc(shop.name) + ' itself. Cash on Delivery, 2–5 working days across Pakistan.</p></div></div></div></section>' +
+    '<div id="stickyBar">' + stickyBarHTML(shop) + "</div></div>" +
+    shopFoot(shop);
+  armReveal();
+  startCountdown();
+  var sq = document.getElementById("sq");
+  if (sq && shopFilter.q) { sq.focus(); sq.setSelectionRange(sq.value.length, sq.value.length); }
+}
+function openProduct(slug, pid) {
+  var shop = findShop(slug); if (!shop) return;
+  if (!canViewShop(shop)) return;
+  var all = (state.productsByShop[slug] || []).filter(function (x) { return x.active !== false; });
+  var p = all.filter(function (x) { return String(x.id) === String(pid); })[0];
+  if (!p) return;
+  pdpState = { qty: 1, pid: p.id, slug: slug };
+  var imgs = productImages(p);
+  var fp = finalPrice(p), d = Number(p.discount_percent || 0);
+  var inStock = Number(p.stock) > 0;
+  var main = imgs.length ? '<img id="galMain" src="' + esc(imgs[0]) + '" alt="' + esc(p.name) + '">' : '<div class="ph-fallback" style="height:100%">' + bagSVG("#A78BFA") + "</div>";
+  var thumbs = imgs.length > 1 ? '<div class="gthumbs">' + imgs.map(function (u, i) {
+    return '<button class="gthumb' + (i === 0 ? " on" : "") + '" onclick="galSwap(this,\'' + esc(u) + '\')"><img src="' + esc(u) + '" alt="Photo ' + (i + 1) + " of " + esc(p.name) + '"></button>';
+  }).join("") + "</div>" : "";
+  var related = all.filter(function (x) { return String(x.id) !== String(p.id) && x.category === p.category; }).concat(all.filter(function (x) { return String(x.id) !== String(p.id) && x.category !== p.category; })).slice(0, 3);
+  var relCards = related.map(function (r) {
+    var ri = productImages(r), rf = finalPrice(r), rd = Number(r.discount_percent || 0);
+    return '<div class="pcard"><div class="pimg" onclick="openProduct(\'' + slug + "','" + r.id + '\')">' + (rd ? '<span class="offbadge">-' + rd + '% OFF</span>' : "") + (ri.length ? '<img src="' + esc(ri[0]) + '" alt="' + esc(r.name) + '" loading="lazy">' : '<div class="ph-fallback">' + bagSVG("#A78BFA") + "</div>") + '</div><div class="pbody"><span class="cat">' + esc(r.category || "") + "</span><h3>" + esc(r.name) + '</h3><div class="price">' + (rd ? "<s>" + fmt(r.price) + "</s>" : "") + fmt(rf) + "</div></div></div>";
+  }).join("");
+  document.getElementById("modalBox").innerHTML =
+    '<div style="display:flex;justify-content:space-between;align-items:start;gap:10px"><span class="cat">' + esc(p.category || shop.name) + '</span><button class="btn small ghost" onclick="closeModal()">Close</button></div>' +
+    '<div class="pdp" style="margin-top:12px"><div><div class="gal-main" onclick="galToggleZoom(event)" onmousemove="galPan(event)">' + main + (imgs.length ? '<span class="zoomhint">Tap image to zoom</span>' : "") + "</div>" + thumbs + '</div>' +
+    '<div class="pdp-info"><h2 style="margin:0;font-family:Sora,sans-serif;font-size:clamp(24px,3.4vw,32px);letter-spacing:-.5px;line-height:1.15">' + esc(p.name) + "</h2>" +
+    '<div style="margin-top:10px">' + (inStock ? '<span class="pill ok">In Stock' + (Number(p.stock) <= 5 ? " · Only " + p.stock + " left" : "") + "</span>" : '<span class="pill bad">Out of Stock</span>') + ' <span class="pill soft">Cash on Delivery</span></div>' +
+    '<div class="price" style="margin-top:16px;font-size:27px">' + (d ? "<s>" + fmt(p.price) + "</s>" : "") + fmt(fp) + (d ? ' <span class="pill bad">-' + d + '%</span>' : "") + "</div>" +
+    (d ? '<p class="savepill" style="margin:4px 0 0">You save ' + fmt(Number(p.price) - fp) + " on this item</p>" : "") +
+    '<p style="color:var(--ink2);line-height:1.7;margin:14px 0 0">' + esc(p.description || ("Handpicked from " + shop.name + " \u00b7 " + shopAddr(shop.slug) + ". Order today and pay in cash when your parcel arrives at your door.")) + '</p>' +
+    '<div style="margin-top:14px"><button class="btn ghost small" data-wishlabel="' + p.id + '" onclick="toggleWish(\'' + p.id + '\',event)">' + (state.wishlist[p.id] ? "\u2665 Saved to Wishlist" : "\u2661 Save to Wishlist") + "</button></div>" +
+    (inStock ? '<div style="display:flex;gap:10px;align-items:center;margin-top:20px;flex-wrap:wrap"><span class="qty qty-lg"><button onclick="pdpSetQty(-1)" aria-label="Decrease quantity">−</button><b id="pdpQty" style="min-width:26px;text-align:center">1</b><button onclick="pdpSetQty(1)" aria-label="Increase quantity">+</button></span>' +
+    '<button class="btn" style="flex:1;min-width:170px" onclick="pdpAdd(true)">Add to Bag — ' + fmt(fp) + "</button></div>" : "") +
+    '<div class="deli"><div><b>Delivery</b> · 2–5 working days across Pakistan · ' + fmt(DELIVERY_FEE) + ' · <b>FREE over ' + fmt(FREE_OVER) + '</b></div><div><b>Payment</b> · Cash on Delivery — no advance payment needed</div><div><b>Sold by</b> · ' + esc(shop.name) + ' — your order goes directly to this shop</div><div><b>Easy Returns</b> · Check your item on arrival; contact the shop for a quick return or exchange</div></div>' +
+    "</div></div>" +
+    (related.length ? '<div class="related"><h3 style="font-family:Sora,sans-serif;font-size:20px;margin:26px 0 12px">You may also like</h3><div class="grid">' + relCards + "</div></div>" : "");
+  document.getElementById("modal").classList.add("open");
+  var mb = document.getElementById("modal"); if (mb) mb.scrollTop = 0;
+}
+function quickView(slug, pid) {
+  var shop = findShop(slug); if (!shop) return;
+  if (!canViewShop(shop)) return;
+  var all = (state.productsByShop[slug] || []).filter(function (x) { return x.active !== false; });
+  var p = all.filter(function (x) { return String(x.id) === String(pid); })[0];
+  if (!p) return;
+  pdpState = { qty: 1, pid: p.id, slug: slug };
+  var imgs = productImages(p);
+  var fp = finalPrice(p), d = Number(p.discount_percent || 0);
+  var inStock = Number(p.stock) > 0;
+  document.getElementById("modalBox").innerHTML =
+    '<div style="display:flex;justify-content:space-between;align-items:start;gap:10px"><span class="cat">Quick View</span><button class="btn small ghost" onclick="closeModal()">Close</button></div>' +
+    '<div style="display:grid;grid-template-columns:132px 1fr;gap:16px;margin-top:12px;align-items:start">' +
+    '<div class="gal-main" style="cursor:pointer" onclick="openProduct(\'' + slug + "','" + p.id + '\')">' + (imgs.length ? '<img src="' + esc(imgs[0]) + '" alt="' + esc(p.name) + '">' : '<div class="ph-fallback" style="height:100%">' + bagSVG("#A78BFA") + "</div>") + "</div>" +
+    '<div><span class="cat">' + esc(p.category || "") + '</span><h3 style="margin:2px 0 6px;font-size:19px;line-height:1.3">' + esc(p.name) + "</h3>" +
+    '<div class="price" style="font-size:21px">' + (d ? "<s>" + fmt(p.price) + "</s>" : "") + fmt(fp) + (d ? ' <span class="pill bad">-' + d + '%</span>' : "") + "</div>" +
+    '<div style="margin-top:9px">' + (inStock ? '<span class="pill ok">In Stock</span>' : '<span class="pill bad">Out of Stock</span>') + ' <span class="pill soft">Cash on Delivery</span></div>' +
+    (inStock ? '<div style="display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap"><span class="qty"><button onclick="pdpSetQty(-1)" aria-label="Decrease quantity">−</button><b id="pdpQty" style="min-width:24px;text-align:center">1</b><button onclick="pdpSetQty(1)" aria-label="Increase quantity">+</button></span><button class="btn small" onclick="pdpAdd(true)">Add to Bag</button><button class="wishbtn' + (state.wishlist[p.id] ? " on" : "") + '" style="position:static" data-pid="' + p.id + '" onclick="toggleWish(\'' + p.id + '\',event)" aria-label="Save to wishlist">' + heartSVG() + "</button></div>" : "") +
+    '<div><button class="btn ghost small" style="margin-top:14px" onclick="openProduct(\'' + slug + "','" + p.id + '\')">View Full Details</button></div>' +
+    "</div></div>";
+  document.getElementById("modal").classList.add("open");
+}
+function galSwap(btn, url) {
+  document.getElementById("galMain").src = url;
+  var ts = btn.parentNode.querySelectorAll(".gthumb"); for (var i = 0; i < ts.length; i++) ts[i].classList.remove("on");
+  btn.classList.add("on");
+}
+function closeModal() { document.getElementById("modal").classList.remove("open"); }
+
+// ================= CART & CHECKOUT =================
+function cartItems() {
+  var out = [];
+  Object.keys(state.cart).forEach(function (pid) {
+    var slug = state.cartMeta[pid] || state.cartShop;
+    var list = state.productsByShop[slug] || [];
+    var prod = list.filter(function (x) { return String(x.id) === String(pid); })[0];
+    if (prod && state.cart[pid] > 0) out.push({ p: prod, qty: state.cart[pid], shop: findShop(slug) });
+  });
+  return out;
+}
+function cartCount() { return cartItems().reduce(function (a, i) { return a + i.qty; }, 0); }
+function cartSubtotal() { return cartItems().reduce(function (a, i) { return a + finalPrice(i.p) * i.qty; }, 0); }
+function cartGroups() {
+  var groups = {};
+  cartItems().forEach(function (i) { var slug = i.shop ? i.shop.slug : "zyn"; if (!groups[slug]) groups[slug] = { shop: i.shop, items: [] }; groups[slug].items.push(i); });
+  return Object.keys(groups).map(function (k) { var g = groups[k]; g.sub = g.items.reduce(function (a, i) { return a + finalPrice(i.p) * i.qty; }, 0); g.fee = g.sub === 0 || g.sub >= FREE_OVER ? 0 : DELIVERY_FEE; g.total = g.sub + g.fee; return g; });
+}
+function addToCart(pid) {
+  if (state.route.name === "shop" && state.route.slug) state.cartMeta[pid] = state.route.slug;
+  state.cart[pid] = (state.cart[pid] || 0) + 1; toast("Added to bag"); refreshShopBar();
+  var b = document.querySelector(".topbar .bagbtn") || document.querySelector(".topbar .btn");
+  if (b) { b.classList.remove("bump"); void b.offsetWidth; b.classList.add("bump"); }
+}
+function setQty(pid, q) { if (q <= 0) { delete state.cart[pid]; delete state.cartMeta[pid]; } else state.cart[pid] = q; renderCart(); refreshShopBar(); }
+function refreshShopBar() {
+  if (state.route.name === "shop") {
+    var shop = findShop(state.route.slug); if (!shop) return;
+    var bar = document.querySelector(".topbar"); if (bar) bar.outerHTML = shopBar(shop);
+    var bn = document.querySelector(".bottomnav"); if (bn) bn.outerHTML = bottomNavShop(shop);
+  } else if (state.route.name === "home" || state.route.name === "track") {
+    var bar2 = document.querySelector(".topbar"); if (bar2) bar2.outerHTML = platformBar();
+    var bn2 = document.querySelector(".bottomnav"); if (bn2) bn2.outerHTML = bottomNavPlatform();
+  }
+  updateStickyBar();
+}
+function openCart() { renderCart(); document.getElementById("cartDrawer").classList.add("open"); }
+function closeCart() { document.getElementById("cartDrawer").classList.remove("open"); }
+function renderCart() {
+  var items = cartItems(), groups = cartGroups();
+  var grand = groups.reduce(function (a, g) { return a + g.total; }, 0);
+  var rows = groups.map(function (g) {
+    var head = '<div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--line)"><b>' + esc(g.shop ? g.shop.name : "Shop") + (g.shop && g.shop.slug === "zyn" ? " ★ Official" : "") + '</b> <span style="color:var(--ink2);font-size:12.5px">' + esc(g.shop ? shopAddr(g.shop.slug) : "") + '</span></div>';
+    var lines = g.items.map(function (i) {
+      var imgs = productImages(i.p);
+      return '<div class="crow">' + (imgs.length ? '<img src="' + esc(imgs[0]) + '" alt="">' : "") +
+        "<div style=\"flex:1\"><b>" + esc(i.p.name) + "</b><br><span style=\"color:var(--ink2);font-size:13.5px\">" + fmt(finalPrice(i.p)) + '</span></div>' +
+        '<span class="qty"><button onclick="setQty(\'' + i.p.id + "'," + (i.qty - 1) + ')">−</button><b>' + i.qty + '</b><button onclick="setQty(\'' + i.p.id + "'," + (i.qty + 1) + ')">+</button></span>' +
+        "<b>" + fmt(finalPrice(i.p) * i.qty) + "</b>" + '<button onclick="removeFromCart(\'' + i.p.id + '\')" aria-label="Remove item" style="background:none;border:0;color:var(--bad);font-size:19px;cursor:pointer;padding:4px;min-height:32px">×</button></div>';
+    }).join("");
+    return head + lines + '<div class="sumrow"><span>Subtotal — ' + esc(g.shop ? g.shop.name : "") + '</span><b>' + fmt(g.sub) + '</b></div><div class="sumrow"><span>Delivery</span><b>' + (g.fee ? fmt(g.fee) : "FREE") + '</b></div>';
+  }).join("");
+  document.getElementById("cartPanel").innerHTML =
+    '<div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0">Your Bag</h2><button class="btn small ghost" onclick="closeCart()">Close</button></div>' +
+    '<p style="color:var(--ink2);margin:6px 0 0">One bag for the whole marketplace — products from different shops are split into separate orders for each seller at checkout.</p>' +
+    (items.length ? rows +
+      '<div style="margin-top:14px"><div class="sumrow" style="font-size:17px"><span>Grand Total (COD)</span><b>' + fmt(grand) + "</b></div></div>" +
+      '<button class="btn" style="width:100%;margin-top:12px" onclick="showCheckout()">Checkout — Cash on Delivery</button>'
+      : '<p style="color:var(--ink2);margin-top:16px">Your bag is empty. Browse the <a href="#/" onclick="closeCart()">marketplace</a> to add products from any shop.</p>');
+}
+function showCheckout() {
+  var groups = cartGroups(); if (!groups.length) return;
+  var grand = groups.reduce(function (a, g) { return a + g.total; }, 0);
+  var breakdown = groups.map(function (g) { return '<div class="sumrow"><span>' + esc(g.shop ? g.shop.name : "Shop") + ' — ' + g.items.reduce(function (a, i) { return a + i.qty; }, 0) + ' item(s) incl. delivery</span><b>' + fmt(g.total) + "</b></div>"; }).join("");
+  document.getElementById("modalBox").innerHTML =
+    "<h2 style=\"margin:0 0 4px\">Checkout</h2><p style=\"color:var(--ink2);margin:0 0 6px\">Pay cash when your orders arrive. One checkout creates a separate order for each shop — every seller receives only their own order and their own email notification.</p>" +
+    '<div style="margin:12px 0">' + breakdown + '<div class="sumrow" style="font-size:16px"><span>Grand Total (COD)</span><b>' + fmt(grand) + "</b></div></div>" +
+    '<div class="msg" id="coMsg"></div>' +
+    '<label>Full name *</label><input id="coName" autocomplete="name" placeholder="e.g. Ayesha Khan">' +
+    '<label>Phone (WhatsApp) *</label><input id="coPhone" type="tel" autocomplete="tel" placeholder="03XX XXXXXXX">' +
+    '<div class="two"><div><label>City *</label><input id="coCity" placeholder="e.g. Lahore"></div>' +
+    '<div><label>Address *</label><input id="coAddr" placeholder="House, street, area"></div></div>' +
+    '<label>Email for confirmation (optional)</label><input id="coEmail" type="email" placeholder="you@example.com">' +
+    '<button class="btn" style="width:100%;margin-top:18px" id="coBtn" onclick="placeOrder()">Confirm Order — ' + fmt(grand) + "</button>";
+  document.getElementById("modal").classList.add("open");
+}
+function placeOrder() {
+  var name = document.getElementById("coName").value.trim(),
+      phone = document.getElementById("coPhone").value.trim(),
+      city = document.getElementById("coCity").value.trim(),
+      addr = document.getElementById("coAddr").value.trim(),
+      cemail = document.getElementById("coEmail") ? document.getElementById("coEmail").value.trim() : "",
+      msg = document.getElementById("coMsg");
+  if (!name || !phone || !city || !addr) { msg.className = "msg err"; msg.textContent = "Please fill in all fields so the shops can deliver your order."; return; }
+  var groups = cartGroups(); if (!groups.length) return;
+  var parent = "ZYN-" + Math.floor(1000 + Math.random() * 9000);
+  var grand = groups.reduce(function (a, g) { return a + g.total; }, 0);
+  var btn = document.getElementById("coBtn"); btn.disabled = true; btn.textContent = "Placing orders…";
+  var jobs = groups.map(function (g, idx) {
+    var shop = g.shop; if (!shop) return Promise.resolve(null);
+    var orderNumber = parent + "-" + (idx + 1);
+    var payload = {
+      order_number: orderNumber, shop_slug: shop.slug, customer_name: name, phone: phone, city: city, address: addr,
+      items: g.items.map(function (i) { return { name: i.p.name, qty: i.qty, price: finalPrice(i.p) }; }),
+      subtotal: g.sub, delivery_fee: g.fee, total: g.total, status: "Pending"
+    };
+    return sbInsert("shop_orders", payload).then(function (rows) {
+      if (!rows) return null;
+      /* Seller notification — addressed ONLY to this shop's own business email. */
+      sendOrderEmail({
+        business_email: shop.business_email, shop_name: shop.name, shop_slug: shop.slug, order_number: orderNumber, parent_order: parent,
+        customer_name: name, phone: phone, city: city, address: addr,
+        items: payload.items, subtotal: g.sub, delivery_fee: g.fee, total: g.total, payment: "Cash on Delivery"
+      });
+      return { shop: shop, orderNumber: orderNumber, total: g.total };
+    });
+  });
+  Promise.all(jobs).then(function (done) {
+    var ok = done.filter(Boolean);
+    if (!ok.length) { btn.disabled = false; btn.textContent = "Try Again"; msg.className = "msg err"; msg.textContent = "The order could not be placed. Please check your connection and try again."; return; }
+    state.cart = {}; state.cartMeta = {};
+    var lines = ok.map(function (o) { return "<b>" + esc(o.orderNumber) + "</b> · " + esc(o.shop.name) + " · " + fmt(o.total) + " — confirmation sent to " + esc(o.shop.business_email || "the shop"); }).join("<br>");
+    document.getElementById("modalBox").innerHTML =
+      '<div style="text-align:center;padding:10px 0"><div style="font-size:44px">✅</div><h2 style="margin:8px 0 4px">Order placed!</h2>' +
+      '<p style="color:var(--ink2)">Marketplace order <b>' + esc(parent) + "</b> · Grand total <b>" + fmt(grand) + "</b> (Cash on Delivery)</p>" +
+      '<p style="color:var(--ink2);text-align:left;line-height:1.8">' + lines + "</p>" +
+      '<p style="color:var(--ink2)">Track any sub-order any time on the <a href="#/track" onclick="closeModal()">Track Order</a> page with its order number and your phone number. Each shop will contact you on ' + esc(phone) + " to confirm delivery.</p>" +
+      '<button class="btn" style="width:100%;margin-top:10px" onclick="closeModal();closeCart();refreshShopBar()">Continue Shopping</button></div>';
+  });
+}
+
+// ================= TRACK ORDER (customer) =================
+function viewTrack() {
+  document.getElementById("app").innerHTML = platformBar() +
+    '<div class="wrap"><div class="authbox" style="max-width:560px"><div class="card">' +
+    '<h2 style="margin:0 0 4px">Track your order</h2><p style="color:var(--ink2);margin:0">Enter a sub-order number from your confirmation (e.g. ZYN-1234-1) and the phone number you ordered with.</p>' +
+    '<div class="msg" id="trMsg"></div>' +
+    '<label>Order number *</label><input id="trNum" placeholder="e.g. ZYN-1234-1 or ZORA-1397" style="text-transform:uppercase">' +
+    '<label>Phone number *</label><input id="trPhone" type="tel" placeholder="03XX XXXXXXX">' +
+    '<button class="btn" style="width:100%;margin-top:16px" id="trBtn" onclick="doTrack()">Track Order</button>' +
+    '<div id="trResult"></div>' +
+    "</div></div></div>" + platformFoot();
+}
+function doTrack() {
+  var num = document.getElementById("trNum").value.trim().toUpperCase(), phone = document.getElementById("trPhone").value.trim();
+  var m = document.getElementById("trMsg"), res = document.getElementById("trResult"), btn = document.getElementById("trBtn");
+  if (!num || phone.replace(/\D/g, "").length < 10) { m.className = "msg err"; m.textContent = "Enter the order number and the full phone number used at checkout."; return; }
+  btn.disabled = true; btn.textContent = "Searching…"; m.className = "msg"; res.innerHTML = "";
+  sbGet("shop_orders", "select=*&order_number=eq." + encodeURIComponent(num)).then(function (rows) {
+    btn.disabled = false; btn.textContent = "Track Order";
+    var o = (rows || [])[0];
+    if (!o || String(o.phone || "").replace(/\D/g, "") !== phone.replace(/\D/g, "")) { m.className = "msg err"; m.textContent = "No order found with that number and phone. Check both and try again."; return; }
+    var shop = findShop(o.shop_slug);
+    var steps = ["Pending", "Confirmed", "Shipped", "Delivered"], idx = steps.indexOf(o.status);
+    var items = Array.isArray(o.items) ? o.items.map(function (i) { return esc(i.name) + " ×" + i.qty + " — " + fmt(i.price * i.qty); }).join("<br>") : esc(String(o.items || ""));
+    res.innerHTML = '<div style="margin-top:18px;border-top:1px solid var(--line);padding-top:16px"><b style="font-size:17px">' + esc(o.order_number) + '</b> · ' + esc(shop ? shop.name : o.shop_slug) + '<br><span style="color:var(--ink2);font-size:13.5px">Placed ' + esc(new Date(o.created_at).toLocaleString("en-PK")) + ' · Cash on Delivery</span>' +
+      (o.status === "Cancelled" ? '<p><span class="pill bad">Cancelled</span></p>' : '<div class="tracksteps">' + steps.map(function (s, i) { return '<span class="' + (idx >= i ? "done" : "") + '">' + s + "</span>"; }).join("") + "</div>") +
+      '<p style="line-height:1.8">' + items + '</p><div class="sumrow"><span>Total (COD)</span><b>' + fmt(o.total) + '</b></div>' +
+      '<p style="color:var(--ink2);font-size:13.5px">Delivery to ' + esc(o.city || "") + " — " + esc(o.address || "") + '. The shop contacts you on ' + esc(o.phone) + ".</p>" +
+      '<label style="margin-top:14px">Rate this order (saved with your review)</label><div style="display:flex;gap:8px;flex-wrap:wrap"><select id="rvStars" style="width:auto"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select><input id="rvText" placeholder="Write a short review…" style="flex:1;min-width:180px"><button class="btn small" onclick="saveReview(\'' + esc(o.order_number) + '\')">Save Review</button></div><div class="msg" id="rvMsg"></div></div>';
+  });
+}
+function saveReview(orderNumber) {
+  var stars = document.getElementById("rvStars").value, text = document.getElementById("rvText").value.trim(), m = document.getElementById("rvMsg");
+  if (!overlay.reviews) overlay.reviews = {};
+  overlay.reviews[orderNumber] = { stars: stars, text: text, when: new Date().toISOString() };
+  saveOverlay();
+  m.className = "msg okm"; m.textContent = "Thank you — your " + stars + "-star review was saved for order " + orderNumber + ".";
+}
+
+// ================= AUTH VIEWS =================
+var pendingLogin = null; // { email, dest, isSignup | isReset, signupPassword? } — memory only, until the OTP verifies
+var pendingReset = null; // { token, user, email } — memory only, until the new password is saved
+var loginNotice = null; // one-line message shown once on the sign-in screen (e.g. after a password change)
+// ---- OTP cooldown (client-side, global) ----
+// Supabase throttles OTP emails per project/IP, not just per address —
+// hammering the button (even with a brand-new email) triggers
+// "too many codes requested". So: ONE OTP request per click, an
+// in-flight lock against double-clicks, and a hard 60-second cooldown
+// after every send attempt that reached Supabase. Nothing in this file
+// ever calls authSendOtp on page load, route change or re-render —
+// OTPs are sent only from the sign-up, forgot-password and resend click
+// handlers, and all refuse to fire while a send is in flight or cooling
+// down. Sign-in never sends an OTP at all.
+var OTP_COOLDOWN_MS = 60000;
+var OTP_RATE_MSG = "Code already sent \u2014 check your inbox / Spam, wait 60 seconds before resending";
+var otpCooldownUntil = 0;
+var otpCooldownTimer = null;
+var otpSending = false;
+function otpCooldownLeft() { var s = Math.ceil((otpCooldownUntil - Date.now()) / 1000); return s > 0 ? s : 0; }
+function isRateLimitMsg(m) { return /rate|limit|too many|over_email_send|429/i.test(String(m || "")); }
+function startOtpCooldown() {
+  otpCooldownUntil = Date.now() + OTP_COOLDOWN_MS;
+  if (otpCooldownTimer) clearInterval(otpCooldownTimer);
+  otpCooldownTimer = setInterval(refreshOtpCooldownUI, 500);
+  refreshOtpCooldownUI();
+}
+function refreshOtpCooldownUI() {
+  var left = otpCooldownLeft();
+  if (left <= 0 && otpCooldownTimer) { clearInterval(otpCooldownTimer); otpCooldownTimer = null; }
+  var btn = document.getElementById("authBtn");
+  // The cooldown only ever applies to code-sending buttons (sign-up and
+  // password reset). The sign-in button is never disabled by it —
+  // sign-in sends no code.
+  if (btn && !otpSending && btn.getAttribute("data-kind") !== "login") {
+    if (left > 0) {
+      btn.disabled = true;
+      btn.textContent = "Resend code in " + left + "s";
+    } else if (btn.textContent.indexOf("Resend code in") === 0) {
+      btn.disabled = false;
+      btn.textContent = btn.getAttribute("data-kind") === "forgot" ? "Email Me a Reset Code" : "Email Me a Sign-Up Code";
+    }
+  }
+  var note = document.getElementById("otpCooldownNote");
+  if (note) {
+    if (left > 0) { note.style.display = "block"; note.textContent = OTP_RATE_MSG; }
+    else note.style.display = "none";
+  }
+  var rb = document.getElementById("resendOtpBtn");
+  if (rb && !otpSending) {
+    if (left > 0) { rb.disabled = true; rb.textContent = "Resend code in " + left + "s"; }
+    else { rb.disabled = false; rb.textContent = "Resend code"; }
+  }
+}
+function viewLogin(mode, dest) {
+  if (mode === "forgot") { viewForgot(dest); return; }
+  var signup = mode === "signup";
+  document.getElementById("app").innerHTML = platformBar() +
+    '<div class="wrap"><div class="authbox"><div class="card">' +
+    '<h2 style="margin:0 0 4px">' + (signup ? "Create your owner account" : "Owner Login") + "</h2>" +
+    '<p style="color:var(--ink2);margin:0">' + (signup
+      ? "Create your account with your email and a password you choose. We then email you a 6-digit code — type the code here in this page to finish. No links to tap, nothing else to open."
+      : "Log in with your own email and password — that's all. No code is emailed and no code screen appears; your panel opens as soon as your password verifies.") + "</p>" +
+    '<div class="msg" id="authMsg"></div>' +
+    '<label>Email</label><input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com">' +
+    '<label>Password</label><input id="authPass" type="password" autocomplete="' + (signup ? "new-password" : "current-password") + '" placeholder="Your password">' +
+    '<button class="btn" style="width:100%;margin-top:18px" id="authBtn" data-kind="' + (signup ? "signup" : "login") + '" onclick="submitAuth(\'' + (signup ? "signup" : "login") + "','" + (dest || "admin") + '\')">' + (signup ? "Email Me a Sign-Up Code" : "Log In") + "</button>" +
+    (signup ? '<p class="cooldown-note" id="otpCooldownNote" style="display:none"></p>' : "") +
+    (signup ? "" : '<p style="text-align:center;margin:14px 0 0;font-size:14.5px"><a href="#/login?mode=forgot">Forgot password?</a></p>') +
+    '<p style="text-align:center;margin:16px 0 0;font-size:14.5px">' + (signup
+      ? 'Already have an account? <a href="#/login">Log in</a>'
+      : 'New to ZYN Shops? <a href="#/login?mode=signup">Create an account</a>') + "</p>" +
+    "</div></div></div>" + platformFoot();
+  if (loginNotice) { authMsg("okm", loginNotice); loginNotice = null; }
+  // Never auto-send an OTP on render — only reflect an active cooldown.
+  refreshOtpCooldownUI();
+}
+function authMsg(kind, text) { var m = document.getElementById("authMsg"); if (!m) return; m.className = "msg " + kind; m.textContent = text; }
+function submitAuth(kind, dest) {
+  var emailEl = document.getElementById("authEmail"), passEl = document.getElementById("authPass");
+  if (!emailEl || !passEl) return;
+  var email = emailEl.value.trim().toLowerCase();
+  var pass = passEl.value;
+  var btn = document.getElementById("authBtn");
+  if (!email || pass.length < 6) { authMsg("err", "Enter your email and a password of at least 6 characters."); return; }
+  if (kind === "login") { submitLogin(email, pass, dest, btn); return; }
+  // SIGN-UP — an OTP is used here (and in password reset), never at
+  // sign-in. Cooldown / in-flight guard: NEVER send a second OTP
+  // request while one is in flight or while the 60s cooldown is
+  // running. If a code was already requested for this email, jump
+  // straight to the code box so the code already in the inbox can be
+  // entered.
+  if (otpSending) return;
+  if (otpCooldownLeft() > 0) {
+    if (pendingLogin && pendingLogin.email === email && pendingLogin.isSignup) { viewOtp(dest, "warn"); return; }
+    authMsg("warnm", OTP_RATE_MSG);
+    refreshOtpCooldownUI();
+    return;
+  }
+  otpSending = true;
+  btn.disabled = true; btn.textContent = "Sending code\u2026";
+  function done() { otpSending = false; }
+  // Handles the single OTP response for this click. On success AND on
+  // a rate-limit reply a code is already on its way, so: start the 60s
+  // cooldown and show the OTP entry box immediately either way.
+  function handleOtpResult(r, fallbackErr) {
+    done();
+    var m = (r.body && (r.body.msg || r.body.message || r.body.error_description)) || "";
+    var status = r.status || 0;
+    if (r.ok) { startOtpCooldown(); viewOtp(dest); return true; }
+    if (status === 429 || isRateLimitMsg(m)) { startOtpCooldown(); viewOtp(dest, "rate"); return true; }
+    return false;
+  }
+  // SIGN-UP BY CODE ONLY: exactly ONE OTP request for this click.
+  // Supabase emails a 6-digit OTP (create_user makes the account).
+  // The user types the code on the next screen; verifying it creates
+  // + confirms the account and signs them in. No link is ever used.
+  pendingLogin = { email: email, dest: dest, isSignup: true, signupPassword: pass };
+  authSendOtp(email, true).then(function (r) {
+    if (handleOtpResult(r)) return;
+    pendingLogin = null;
+    btn.disabled = false; btn.textContent = "Email Me a Sign-Up Code";
+    authMsg("err", "The sign-up code could not be emailed. Please check the email address and try again.");
+  });
+}
+function submitLogin(email, pass, dest, btn) {
+  // SIGN-IN — email + password ONLY. No OTP is requested, no code email
+  // is sent and no code screen is shown: when Supabase verifies the
+  // password, the returned session opens the admin panel directly.
+  btn.disabled = true; btn.textContent = "Signing in\u2026";
+  authPasswordCheck(email, pass).then(function (r) {
+    if (!r.ok || !r.body || !r.body.access_token || !r.body.user) {
+      btn.disabled = false; btn.textContent = "Log In";
+      var m = (r.body && (r.body.msg || r.body.message || r.body.error_description)) || "";
+      if (/confirm/i.test(m)) {
+        // Account exists but its email was never confirmed (created by
+        // the old link system). Sign-in never sends codes, so point the
+        // owner to Sign Up: entering the same email + password there
+        // emails the one-time sign-up code that confirms the account.
+        authMsg("warnm", "This account's email is not confirmed yet. Go to Sign Up, enter the same email and password, and type the 6-digit code we email you — that confirms the account. After that, sign-in is email + password only.");
+      } else {
+        authMsg("err", "Login failed: wrong email or password. Please check and try again.");
+      }
+      return;
+    }
+    finishLogin(r.body.access_token, r.body.user, dest);
+  });
+}
+// ================= FORGOT PASSWORD =================
+// The only other place an OTP is used: the owner enters their email,
+// a 6-digit code is emailed, they type it here, then set a new
+// password. Same one-code-per-click + 60s cooldown rules as sign-up.
+function viewForgot(dest) {
+  document.getElementById("app").innerHTML = platformBar() +
+    '<div class="wrap"><div class="authbox"><div class="card">' +
+    '<h2 style="margin:0 0 4px">Reset your password</h2>' +
+    '<p style="color:var(--ink2);margin:0">Enter the email of your owner account. We email you a 6-digit code — type the code here in this page, then choose a new password. No links to tap, nothing else to open.</p>' +
+    '<div class="msg" id="authMsg"></div>' +
+    '<label>Email</label><input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com">' +
+    '<button class="btn" style="width:100%;margin-top:18px" id="authBtn" data-kind="forgot" onclick="submitForgot(\'' + (dest || "admin") + '\')">Email Me a Reset Code</button>' +
+    '<p class="cooldown-note" id="otpCooldownNote" style="display:none"></p>' +
+    '<p style="text-align:center;margin:16px 0 0;font-size:14.5px">Remembered it? <a href="#/login">Back to Log in</a></p>' +
+    "</div></div></div>" + platformFoot();
+  // Never auto-send an OTP on render — only reflect an active cooldown.
+  refreshOtpCooldownUI();
+}
+function submitForgot(dest) {
+  var emailEl = document.getElementById("authEmail");
+  if (!emailEl) return;
+  var email = emailEl.value.trim().toLowerCase();
+  var btn = document.getElementById("authBtn");
+  if (!email || email.indexOf("@") === -1) { authMsg("err", "Enter the email address of your owner account."); return; }
+  if (otpSending) return;
+  if (otpCooldownLeft() > 0) {
+    if (pendingLogin && pendingLogin.email === email && pendingLogin.isReset) { viewOtp(dest, "warn"); return; }
+    authMsg("warnm", OTP_RATE_MSG);
+    refreshOtpCooldownUI();
+    return;
+  }
+  otpSending = true;
+  btn.disabled = true; btn.textContent = "Sending code\u2026";
+  // Exactly ONE OTP request for this click (create_user stays off, so
+  // a reset request never creates an account).
+  pendingLogin = { email: email, dest: dest, isReset: true };
+  authSendOtp(email, false).then(function (r) {
+    otpSending = false;
+    var m = (r.body && (r.body.msg || r.body.message || r.body.error_description)) || "";
+    var status = r.status || 0;
+    if (r.ok || status === 429 || isRateLimitMsg(m)) {
+      startOtpCooldown();
+      viewOtp(dest, r.ok ? undefined : "rate");
+      return;
+    }
+    pendingLogin = null;
+    btn.disabled = false; btn.textContent = "Email Me a Reset Code";
+    authMsg("err", "The reset code could not be emailed. Please check the email address and try again.");
+  });
+}
+function viewOtp(dest, notice) {
+  if (!pendingLogin) { location.hash = "#/login"; return; }
+  document.getElementById("app").innerHTML = platformBar() +
+    '<div class="wrap"><div class="authbox"><div class="card">' +
+    '<h2 style="margin:0 0 4px">' + (pendingLogin.isSignup ? "Enter your sign-up code" : "Enter your reset code") + '</h2>' +
+    '<p style="color:var(--ink2);margin:0">We emailed a 6-digit code to <b>' + esc(pendingLogin.email) + "</b>. Type the code here — " + (pendingLogin.isSignup ? "that finishes creating your account and opens your panel" : "that lets you choose a new password") + ". You do not need to tap any link in the email. If it does not arrive within a minute, check your Spam folder.</p>" +
+    '<div class="msg" id="otpMsg"></div>' +
+    '<label>6-digit code</label><input id="otpCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" style="font-size:22px;letter-spacing:8px;text-align:center">' +
+    '<button class="btn" style="width:100%;margin-top:18px" id="otpBtn" onclick="submitOtp()">' + (pendingLogin.isSignup ? "Verify Code &amp; Open My Panel" : "Verify Code &amp; Continue") + '</button>' +
+    '<p class="cooldown-note" id="otpCooldownNote" style="display:none"></p>' +
+    '<p style="text-align:center;margin:14px 0 0;font-size:14.5px"><button type="button" class="resendbtn" id="resendOtpBtn" onclick="resendOtp()">Resend code</button> · <a href="#/login">Start over</a></p>' +
+    "</div></div></div>" + platformFoot();
+  var m = document.getElementById("otpMsg");
+  if (notice === "rate" && m) { m.className = "msg warnm"; m.textContent = OTP_RATE_MSG; }
+  else if (notice === "warn" && m) { m.className = "msg warnm"; m.textContent = OTP_RATE_MSG; }
+  // Never auto-send an OTP on render — only reflect an active cooldown.
+  refreshOtpCooldownUI();
+  var inp = document.getElementById("otpCode"); if (inp) inp.focus();
+}
+function resendOtp() {
+  if (!pendingLogin || otpSending) return;
+  var m = document.getElementById("otpMsg");
+  // Cooldown guard: no second request is sent during the 60s window.
+  if (otpCooldownLeft() > 0) {
+    if (m) { m.className = "msg warnm"; m.textContent = OTP_RATE_MSG; }
+    refreshOtpCooldownUI();
+    return;
+  }
+  otpSending = true;
+  var rb = document.getElementById("resendOtpBtn");
+  if (rb) { rb.disabled = true; rb.textContent = "Sending\u2026"; }
+  // Exactly ONE OTP request for this click.
+  authSendOtp(pendingLogin.email, !!pendingLogin.isSignup).then(function (r) {
+    otpSending = false;
+    var mm = (r.body && (r.body.msg || r.body.message || r.body.error_description)) || "";
+    if (r.ok) {
+      startOtpCooldown();
+      if (m) { m.className = "msg okm"; m.textContent = "A new code was emailed to " + pendingLogin.email + ". Check your inbox / Spam."; }
+    } else if ((r.status || 0) === 429 || isRateLimitMsg(mm)) {
+      startOtpCooldown();
+      if (m) { m.className = "msg warnm"; m.textContent = OTP_RATE_MSG; }
+    } else {
+      if (m) { m.className = "msg err"; m.textContent = "Could not resend the code. Please try again in a moment."; }
+    }
+    refreshOtpCooldownUI();
+  });
+}
+function submitOtp() {
+  if (!pendingLogin) { location.hash = "#/login"; return; }
+  var code = document.getElementById("otpCode").value.trim();
+  var m = document.getElementById("otpMsg"), btn = document.getElementById("otpBtn");
+  if (!/^\d{6}$/.test(code)) { m.className = "msg err"; m.textContent = "Enter the 6-digit code from your email."; return; }
+  btn.disabled = true; btn.textContent = "Verifying…";
+  var email = pendingLogin.email, dest = pendingLogin.dest, newPass = pendingLogin.isSignup ? pendingLogin.signupPassword : null;
+  var isReset = !!pendingLogin.isReset;
+  authVerifyOtp(email, code).then(function (r) {
+    if (!r.ok || !r.body || !r.body.access_token || !r.body.user) {
+      btn.disabled = false; btn.textContent = isReset ? "Verify Code & Continue" : "Verify Code & Open My Panel";
+      m.className = "msg err"; m.textContent = "That code is incorrect or has expired. Check the latest email and try again.";
+      return;
+    }
+    var token = r.body.access_token, user = r.body.user;
+    pendingLogin = null;
+    if (isReset) {
+      // Reset code verified — hold the recovery session in memory only
+      // and ask for the new password. Nobody is signed in yet.
+      pendingReset = { token: token, user: user, email: email };
+      viewNewPassword();
+      return;
+    }
+    if (newPass) {
+      // OTP sign-up created the account without the chosen password —
+      // set it now (best effort) so future sign-ins use email +
+      // password only.
+      authSetPassword(token, newPass).then(function () { finishLogin(token, user, dest); });
+    } else finishLogin(token, user, dest);
+  });
+}
+function viewNewPassword() {
+  if (!pendingReset) { location.hash = "#/login"; return; }
+  document.getElementById("app").innerHTML = platformBar() +
+    '<div class="wrap"><div class="authbox"><div class="card">' +
+    '<h2 style="margin:0 0 4px">Set a new password</h2>' +
+    '<p style="color:var(--ink2);margin:0">Your code is verified. Choose a new password for <b>' + esc(pendingReset.email) + '</b>, type it twice, and save. You will then sign in with the new password — email + password only, no code.</p>' +
+    '<div class="msg" id="npMsg"></div>' +
+    '<label>New password</label><input id="np1" type="password" autocomplete="new-password" placeholder="At least 6 characters">' +
+    '<label>New password again</label><input id="np2" type="password" autocomplete="new-password" placeholder="Repeat the new password">' +
+    '<button class="btn" style="width:100%;margin-top:18px" id="npBtn" onclick="submitNewPassword()">Save New Password</button>' +
+    "</div></div></div>" + platformFoot();
+  var inp = document.getElementById("np1"); if (inp) inp.focus();
+}
+function submitNewPassword() {
+  if (!pendingReset) { location.hash = "#/login"; return; }
+  var p1 = document.getElementById("np1").value, p2 = document.getElementById("np2").value;
+  var m = document.getElementById("npMsg"), btn = document.getElementById("npBtn");
+  if (p1.length < 6) { m.className = "msg err"; m.textContent = "Use a password of at least 6 characters."; return; }
+  if (p1 !== p2) { m.className = "msg err"; m.textContent = "The two passwords do not match. Type the same new password in both boxes."; return; }
+  btn.disabled = true; btn.textContent = "Saving\u2026";
+  authSetPassword(pendingReset.token, p1).then(function (r) {
+    if (!r.ok) {
+      btn.disabled = false; btn.textContent = "Save New Password";
+      m.className = "msg err"; m.textContent = "The new password could not be saved. Please try again.";
+      return;
+    }
+    pendingReset = null;
+    // End the recovery session: the owner now signs in normally with
+    // the new password (email + password only — no code).
+    authLogout();
+    loginNotice = "Password changed. Sign in with your new password.";
+    location.hash = "#/login";
+    route();
+  });
+}
+function finishLogin(token, user, dest) {
+  // Re-verify the session with the server before trusting it.
+  authFetchUser(token).then(function (u) {
+    if (!u || !u.email) { authLogout(); location.hash = "#/login"; return; }
+    setSession(token, u);
+    toast("Welcome back, " + (u.email || ""));
+    if (dest === "super") {
+      if (isSuper()) { location.hash = "#/super-admin"; }
+      else { location.hash = "#/admin"; toast("That account is not the platform Super Admin."); }
+    } else location.hash = "#/admin";
+    route();
+  });
+}
+function doLogout() { authLogout(); toast("Logged out"); location.hash = "#/"; route(); }
+
+// ================= OWNER ADMIN =================
+function requireLogin(dest) {
+  if (state.user) return true;
+  viewLogin("login", dest || "admin");
+  return false;
+}
+function viewAdmin() {
+  if (!requireLogin("admin")) return;
+  // Refresh my shops from the latest platform data (server-verified email match).
+  state.myShops = state.shops.filter(function (s) { return (s.business_email || "").toLowerCase() === (state.user.email || "").toLowerCase(); });
+  if (!state.adminShop || state.myShops.indexOf(state.adminShop) === -1) state.adminShop = state.myShops[0] || null;
+  var app = document.getElementById("app");
+  if (!state.myShops.length) {
+    app.innerHTML = platformBar() + '<div class="wrap"><div class="authbox" style="max-width:560px"><div class="card">' +
+      '<h2 style="margin:0 0 4px">Open your shop</h2><p style="color:var(--ink2);margin:0">Your account (' + esc(state.user.email) + ') has no shop yet. Create one — it starts with a 30-day free trial.</p>' +
+      '<div class="msg" id="csMsg"></div>' + shopFormHTML("cs") +
+      '<button class="btn" style="width:100%;margin-top:18px" onclick="createShop(\'cs\')">Create My Shop</button>' +
+      "</div></div></div>" + platformFoot();
+    return;
+  }
+  var shop = state.adminShop, st = subState(shop), appr = approvalOf(shop);
+  var switcher = state.myShops.map(function (s) {
+    return '<button class="chip' + (s.slug === shop.slug ? " active" : "") + '" onclick="switchShop(\'' + s.slug + '\')">' + esc(s.name) + "</button>";
+  }).join("");
+  app.innerHTML = platformBar() +
+    '<div class="wrap">' +
+    '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:20px"><h2 class="sec" style="margin:0">' + esc(shop.name) + ' — Admin</h2>' +
+    '<span class="pill ' + (st.status === "expired" ? "bad" : st.status === "active" ? "ok" : "warn") + '">' + (st.status === "trial" ? "Free trial · " + st.daysLeft + " days left" : st.status === "active" ? "Subscription active · " + st.daysLeft + " days left" : "Subscription expired") + "</span>" +
+    '<span class="pill appr-' + appr + '">Shop status: ' + appr.charAt(0).toUpperCase() + appr.slice(1) + "</span></div>" +
+    (appr === "pending" ? '<div class="lockbox" style="margin-top:14px"><b>Your shop is pending approval.</b> Finish your design in the <b>Design Studio</b> tab, add products, and the platform admin will review it. Until it is approved, customers cannot see or buy from your shop — only you can preview it.</div>' : "") +
+    (appr === "rejected" ? '<div class="lockbox" style="margin-top:14px"><b>Your shop was not approved.</b> Please review your shop name, description and products, update them, and contact the platform admin to be reviewed again.</div>' : "") +
+    (appr === "suspended" ? '<div class="lockbox" style="margin-top:14px"><b>Your shop is suspended.</b> Your storefront is hidden from customers. Your products, orders and data are safe — contact the platform admin.</div>' : "") +
+    '<p style="color:var(--ink2);margin:6px 0 0">Your shop link: <b>' + esc(shopAddr(shop.slug)) + '</b> · <a href="#/shop/' + esc(shop.slug) + '">Open storefront</a> · Signed in as ' + esc(state.user.email) + "</p>" +
+    '<div class="switcher">' + switcher + '<button class="chip" onclick="showCreateShop()">+ New Shop</button></div>' +
+    '<div id="createShopBox"></div>' +
+    '<div class="tabs">' +
+    [["overview", "Overview"], ["products", "Products"], ["orders", "Orders"], ["studio", "Design Studio"], ["payouts", "Payouts"], ["settings", "Settings"], ["subscription", "Subscription"]].map(function (t) {
+      return '<button class="tab' + (state.adminTab === t[0] ? " active" : "") + '" onclick="state.adminTab=\'' + t[0] + '\';viewAdmin()">' + t[1] + "</button>";
+    }).join("") + "</div>" +
+    '<div id="adminBody"><div class="loading"><span class="spin"></span> Loading…</div></div>' +
+    "</div>" + platformFoot();
+  if (state.adminTab === "products") renderAdminProducts(shop);
+  else if (state.adminTab === "orders") renderAdminOrders(shop);
+  else if (state.adminTab === "studio") renderAdminStudio(shop);
+  else if (state.adminTab === "payouts") renderAdminPayouts(shop);
+  else if (state.adminTab === "settings") renderAdminSettings(shop);
+  else if (state.adminTab === "subscription") renderAdminSubscription(shop);
+  else renderAdminOverview(shop);
+}
+function switchShop(slug) { state.adminShop = findShop(slug); state.editId = null; state.pendingPhotos = []; viewAdmin(); }
+function shopFormHTML(p) {
+  return '<label>Shop name *</label><input id="' + p + 'Name" placeholder="e.g. Glow Studio" oninput="checkSlug(\'' + p + '\')">' +
+    '<label>Shop username (your permanent URL) *</label><input id="' + p + 'Slug" placeholder="e.g. glow-studio" oninput="checkSlug(\'' + p + '\')"><div class="hint" id="' + p + 'SlugHint">Your storefront will live at <b>username.zynshops.pk</b> and #/shop/username. Letters, numbers and dashes only.</div>' +
+    '<div class="two"><div><label>Your name (owner)</label><input id="' + p + 'Owner" placeholder="Your full name"></div>' +
+    '<div><label>Shop category</label><select id="' + p + 'Cat"><option>Fashion</option><option>Handmade</option><option>Beauty</option><option>Electronics</option><option>Home & Living</option><option>Food</option><option>Other</option></select></div></div>' +
+    '<label>Shop description</label><textarea id="' + p + 'Desc" rows="3" placeholder="Tell customers what your shop sells and what makes it special…"></textarea>' +
+    '<div class="two"><div><label>Contact phone / WhatsApp</label><input id="' + p + 'Wa" type="tel" placeholder="03XX XXXXXXX"></div>' +
+    '<div><label>Business address</label><input id="' + p + 'Addr" placeholder="City, area"></div></div>' +
+    '<div class="two"><div><label>Logo image URL (optional)</label><input id="' + p + 'Logo" placeholder="https://…"></div>' +
+    '<div><label>Banner image URL (optional)</label><input id="' + p + 'Banner" placeholder="https://…"></div></div>' +
+    '<label>Shop tagline</label><input id="' + p + 'Tag" placeholder="e.g. Quality products, delivered nationwide">';
+}
+function checkSlug(p) {
+  var nameEl = document.getElementById(p + "Name"), slugEl = document.getElementById(p + "Slug"), hint = document.getElementById(p + "SlugHint");
+  if (!slugEl) return;
+  if (document.activeElement === nameEl && nameEl.value) slugEl.value = slugify(nameEl.value);
+  var slug = slugify(slugEl.value); slugEl.value = slug;
+  if (!hint) return;
+  if (!slug) { hint.innerHTML = "Your storefront will live at <b>username.zynshops.pk</b>."; return; }
+  if (findShop(slug)) hint.innerHTML = '<span style="color:var(--bad)">✗ “' + esc(slug) + '” is already taken — try another username.</span>';
+  else hint.innerHTML = '<span style="color:var(--ok)">✓ “' + esc(slug) + '” is available</span> — your address: <b>' + esc(slug) + '.zynshops.pk</b>';
+}
+function showCreateShop() {
+  document.getElementById("createShopBox").innerHTML = '<div class="card" style="margin-bottom:16px"><h3 style="margin:0 0 6px">Create another shop</h3><div class="msg" id="csMsg"></div>' + shopFormHTML("cs") +
+    '<button class="btn" style="margin-top:16px" onclick="createShop(\'cs\')">Create Shop &amp; Choose Design</button></div>';
+}
+function createShop(p) {
+  var name = document.getElementById(p + "Name").value.trim();
+  var msg = document.getElementById("csMsg");
+  if (!name) { msg.className = "msg err"; msg.textContent = "Give your shop a name."; return; }
+  var slugEl = document.getElementById(p + "Slug");
+  var slug = slugify(slugEl && slugEl.value ? slugEl.value : name);
+  if (!slug) { msg.className = "msg err"; msg.textContent = "Choose a shop username for your URL."; return; }
+  if (findShop(slug)) { msg.className = "msg err"; msg.textContent = "That username is already taken. Pick a different one."; return; }
+  var payload = {
+    slug: slug, name: name,
+    owner_name: document.getElementById(p + "Owner").value.trim() || state.user.email,
+    business_email: state.user.email,
+    whatsapp: document.getElementById(p + "Wa").value.trim() || null,
+    tagline: document.getElementById(p + "Tag").value.trim() || "Welcome to our store",
+    subscription_status: "trial", trial_started_at: new Date().toISOString()
+  };
+  sbInsert("shops", payload).then(function (rows) {
+    if (!rows || !rows[0]) { msg.className = "msg err"; msg.textContent = "The shop could not be created — that username may already exist. Please try another."; return; }
+    var d = designOf({ slug: slug });
+    d.category = document.getElementById(p + "Cat").value;
+    d.description = document.getElementById(p + "Desc").value.trim();
+    d.phone = document.getElementById(p + "Wa").value.trim();
+    d.address = document.getElementById(p + "Addr").value.trim();
+    d.logoUrl = document.getElementById(p + "Logo").value.trim();
+    d.bannerUrl = document.getElementById(p + "Banner").value.trim();
+    d.heroTitle = name; d.heroSubtitle = payload.tagline;
+    saveDesign(slug, d);
+    setApproval(slug, "pending");
+    toast("Shop created — now choose your store design");
+    loadShops().then(function () { setSession(state.token, state.user); state.adminShop = findShop(slug); state.adminTab = "studio"; viewAdmin(); });
+  });
+}
+
+// ---- Seller Overview (THIS SHOP ONLY — a seller never sees any other
+// shop's numbers, marketplace totals, or admin data anywhere) ----
+function renderAdminOverview(shop) {
+  var el = document.getElementById("adminBody"); if (!el) return;
+  loadOrders(shop.slug).then(function (orders) {
+    if (!document.getElementById("adminBody")) return;
+    var m = shopMoney(orders);
+    var products = state.productsByShop[shop.slug] || [];
+    var recent = orders.slice(0, 5);
+    var notifs = orders.slice(0, 6).map(function (o) {
+      return '<div class="notif"><span style="font-weight:800;color:var(--accent2)">#</span><div><b>New order ' + esc(o.order_number) + '</b> — ' + fmt(o.total) + ' · ' + esc(o.status) + '<br><span style="color:var(--ink2);font-size:12.5px">' + esc(new Date(o.created_at).toLocaleString("en-PK")) + ' · ' + esc(o.customer_name || "") + '</span></div></div>';
+    }).join("");
+    var myReviews = Object.keys(overlay.reviews || {}).filter(function (k) { return orders.some(function (o) { return o.order_number === k; }); }).map(function (k) {
+      var r = overlay.reviews[k];
+      return '<div class="notif"><span style="font-weight:800;color:var(--warn)">★</span><div><b>' + esc(r.stars) + '-star review</b> on order ' + esc(k) + (r.text ? ' — “' + esc(r.text) + '”' : "") + '</div></div>';
+    }).join("");
+    el.innerHTML =
+      '<div class="kpi">' +
+      '<div class="card"><b>' + fmt(m.gross) + '</b><span>Your gross sales (all non-cancelled orders)</span></div>' +
+      '<div class="card"><b>' + orders.length + '</b><span>Total orders · ' + m.pendingCount + ' in progress</span></div>' +
+      '<div class="card"><b>' + fmt(m.net) + '</b><span>Your net earnings on delivered orders (after ' + m.commissionPct + '% commission)</span></div>' +
+      '<div class="card"><b>' + products.length + '</b><span>Live products in your shop</span></div></div>' +
+      '<div class="two"><div class="card"><h3 style="margin:0 0 6px">Notifications</h3>' + (notifs || '<p style="color:var(--ink2);margin:0">No orders yet. Share your shop link to get your first sale.</p>') + '</div>' +
+      '<div class="card"><h3 style="margin:0 0 6px">Your money</h3>' +
+      '<div class="sumrow"><span>Delivered sales</span><b>' + fmt(m.deliveredGross) + '</b></div>' +
+      '<div class="sumrow"><span>Marketplace commission (' + m.commissionPct + '%)</span><b>− ' + fmt(m.commission) + '</b></div>' +
+      '<div class="sumrow"><span>Refunds / cancelled</span><b>' + fmt(m.refunds) + '</b></div>' +
+      '<div class="sumrow" style="font-size:16px"><span>Net payable to you</span><b>' + fmt(m.net - payoutsOf(shop.slug).reduce(function (a, x) { return a + Number(x.amount || 0); }, 0)) + '</b></div>' +
+      '<p class="hint">These figures are for <b>' + esc(shop.name) + '</b> only. No other shop can see them, and you cannot see theirs.</p>' +
+      '<h3 style="margin:16px 0 6px">Customer reviews</h3>' + (myReviews || '<p style="color:var(--ink2);margin:0">No reviews yet.</p>') + '</div></div>' +
+      (recent.length ? '<div class="card" style="margin-top:14px"><h3 style="margin:0 0 10px">Latest orders</h3><div class="tblwrap"><table><thead><tr><th>Order</th><th>Customer</th><th>Total</th><th>Status</th></tr></thead><tbody>' + recent.map(function (o) { return "<tr><td><b>" + esc(o.order_number) + "</b></td><td>" + esc(o.customer_name || "") + "</td><td>" + fmt(o.total) + '</td><td>' + esc(o.status) + "</td></tr>"; }).join("") + "</tbody></table></div></div>" : "");
+  });
+}
+// ---- Payouts (seller view: own earnings, commission, refunds, history) ----
+function renderAdminPayouts(shop) {
+  var el = document.getElementById("adminBody"); if (!el) return;
+  loadOrders(shop.slug).then(function (orders) {
+    if (!document.getElementById("adminBody")) return;
+    var m = shopMoney(orders);
+    var pays = payoutsOf(shop.slug);
+    var paid = pays.reduce(function (a, x) { return a + Number(x.amount || 0); }, 0);
+    var delivered = orders.filter(function (o) { return o.status === "Delivered"; });
+    el.innerHTML =
+      '<div class="kpi">' +
+      '<div class="card"><b>' + fmt(m.deliveredGross) + '</b><span>Delivered sales (COD collected)</span></div>' +
+      '<div class="card"><b>− ' + fmt(m.commission) + '</b><span>Commission deducted (' + m.commissionPct + '%)</span></div>' +
+      '<div class="card"><b>' + fmt(paid) + '</b><span>Already paid out to you</span></div>' +
+      '<div class="card"><b>' + fmt(m.net - paid) + '</b><span>Balance payable</span></div></div>' +
+      '<div class="card" style="margin-bottom:14px"><h3 style="margin:0 0 6px">How payouts work</h3><p style="color:var(--ink2);margin:0;line-height:1.65">ZYN deducts ' + m.commissionPct + '% commission only on <b>delivered</b> orders. Cancelled orders (' + fmt(m.refunds) + ') are treated as refunds and never charged. Your balance is settled by the platform admin via Easypaisa/bank — every settlement appears in your history below. Online payment providers (e.g. Safepay) will plug into this same ledger later; a payment is only ever counted after provider webhook verification, never from a button click.</p></div>' +
+      '<div class="card" style="margin-bottom:14px"><h3 style="margin:0 0 10px">Delivered orders in this ledger (' + delivered.length + ')</h3><div class="tblwrap"><table><thead><tr><th>Order</th><th>Date</th><th>Gross</th><th>Commission</th><th>Your net</th></tr></thead><tbody>' +
+      (delivered.map(function (o) { var c = Math.round(Number(o.total || 0) * m.commissionPct / 100); return "<tr><td><b>" + esc(o.order_number) + "</b></td><td>" + esc(new Date(o.created_at).toLocaleDateString("en-PK")) + "</td><td>" + fmt(o.total) + "</td><td>− " + fmt(c) + "</td><td><b>" + fmt(Number(o.total || 0) - c) + "</b></td></tr>"; }).join("") || '<tr><td colspan="5" style="color:var(--ink2)">No delivered orders yet.</td></tr>') + "</tbody></table></div></div>" +
+      '<div class="card"><h3 style="margin:0 0 10px">Payout history</h3><div class="tblwrap"><table><thead><tr><th>Date</th><th>Amount</th><th>Note</th></tr></thead><tbody>' +
+      (pays.map(function (x) { return "<tr><td>" + esc(new Date(x.when).toLocaleDateString("en-PK")) + "</td><td><b>" + fmt(x.amount) + "</b></td><td>" + esc(x.note || "") + "</td></tr>"; }).join("") || '<tr><td colspan="3" style="color:var(--ink2)">No payouts recorded yet.</td></tr>') + "</tbody></table></div></div>";
+  });
+}
+// ---- Design Studio: six real templates + full customisation ----
+var studioTpl = null;
+function studioPreviewHTML(shop, tplId, dz) {
+  var prods = (state.productsByShop[shop.slug] || []).filter(function (x) { return x.active !== false; }).slice(0, 3);
+  var banner = dz.bannerUrl ? '<img src="' + esc(dz.bannerUrl) + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45">' : "";
+  var logo = dz.logoUrl ? '<img src="' + esc(dz.logoUrl) + '" alt="" style="width:40px;height:40px;border-radius:11px;object-fit:cover">' : "";
+  return '<div class="studioprev tplwrap tpl-' + esc(tplId) + '"><div class="sp-hero hero" style="margin:0;border-radius:0">' + banner + '<div style="position:relative">' + logo +
+    '<div class="hero-eyebrow">' + esc(shop.tagline || shop.name) + '</div><h1 style="font-size:clamp(24px,4vw,36px);margin:0 0 8px">' + esc(dz.heroTitle || shop.name) + '</h1><p style="margin:0">' + esc(dz.heroSubtitle || shop.tagline || "") + '</p>' +
+    (dz.promo ? '<div class="countdown" style="margin-top:12px"><span>' + esc(dz.promo) + '</span></div>' : "") +
+    '<div style="margin-top:14px"><span class="btn small">Shop Collection</span></div></div></div>' +
+    '<div class="sp-grid">' + (prods.length ? prods.map(function (pr) { var im = productImages(pr); return '<div class="sp-prod">' + (im.length ? '<img src="' + esc(im[0]) + '" alt="" loading="lazy">' : '<div style="aspect-ratio:1;background:var(--surface2)"></div>') + '<div><b>' + esc(pr.name) + '</b><br>' + fmt(finalPrice(pr)) + '</div></div>'; }).join("") : '<div style="grid-column:1/-1;color:var(--ink2);padding:8px">Your products will appear here — add products in the Products tab and this preview uses them live.</div>') + '</div>' +
+    '<p style="margin:0;padding:0 14px 14px;color:var(--ink2);font-size:12.5px">' + esc(shop.name) + ' · ' + esc(shopAddr(shop.slug)) + (dz.category ? ' · ' + esc(dz.category) : '') + '</p></div>';
+}
+function renderAdminStudio(shop) {
+  var el = document.getElementById("adminBody"); if (!el) return;
+  loadProducts(shop.slug).then(function () {
+    if (!document.getElementById("adminBody")) return;
+    var dz = designOf(shop), o = ovShop(shop.slug);
+    if (!studioTpl) studioTpl = dz.template;
+    var prods = state.productsByShop[shop.slug] || [];
+    var firstImg = ""; for (var i = 0; i < prods.length; i++) { var im = productImages(prods[i]); if (im.length) { firstImg = im[0]; break; } }
+    var cards = TEMPLATES.map(function (tp) {
+      var bg = dz.bannerUrl || firstImg;
+      return '<button class="tplcard' + (studioTpl === tp.id ? " on" : "") + '" onclick="studioTpl=\'' + tp.id + '\';renderAdminStudio(state.adminShop)">' +
+        '<span class="tplprev" style="background:linear-gradient(140deg,var(--surface3),var(--surface2))">' + (bg ? '<img src="' + esc(bg) + '" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5">' : "") + '<span style="position:relative;font-family:Sora,sans-serif;font-weight:800;font-size:19px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)">' + esc(dz.heroTitle || shop.name) + '</span><span style="position:absolute;top:10px;right:12px;background:' + tp.accent + ';color:#09090B;font-weight:800;font-size:11px;padding:3px 9px;border-radius:999px">' + tp.num + '</span></span>' +
+        '<span class="tplmeta"><b>' + tp.name + '</b><p>' + tp.desc + '</p></span></button>';
+    }).join("");
+    var v = function (x) { return esc(x || ""); };
+    el.innerHTML =
+      '<div style="margin-bottom:16px"><div class="eyebrow">Premium Store Design Studio</div><h2 class="sec" style="margin:0 0 6px">Choose Your Store Experience</h2>' +
+      '<p class="sub" style="margin:0">Your shop deserves its own identity. Select a design that represents your brand. Every template below is a <b>real, working storefront</b> — the preview uses your real shop name, logo, banner, category and products.</p></div>' +
+      '<div class="tplgrid">' + cards + '</div>' +
+      '<h3 style="font-family:Sora,sans-serif;margin:22px 0 10px">Live preview — ' + esc((TEMPLATES.filter(function (x) { return x.id === studioTpl; })[0] || {}).name || studioTpl) + '</h3>' +
+      '<div id="studioPrev">' + studioPreviewHTML(shop, studioTpl, dz) + '</div>' +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><a class="btn" href="#/shop/' + esc(shop.slug) + '">Preview Store</a>' +
+      '<button class="btn" onclick="studioSelect()">Select This Design</button>' +
+      '<button class="btn ghost" onclick="scrollToId(\'customizeBox\')">Customize Design</button></div>' +
+      '<div class="msg" id="studioMsg"></div>' +
+      '<div class="card" id="customizeBox" style="margin-top:18px"><h3 style="margin:0 0 4px">Customize Design — ' + esc(shop.name) + '</h3>' +
+      '<p class="hint" style="margin:0 0 6px">Changes save to your shop only and never touch your products or orders. Design settings are stored per shop; the shops table has no design column yet, so the page also attempts a <b>design_settings</b> database save on every change — it activates automatically the day that column is added (a service-role migration cannot run from this public page, which is why the column is not created from here).</p>' +
+      '<div class="two"><div><label>Primary colour</label><div class="swatches">' + ["#FF6500", "#793BFF", "#C9A86A", "#00B8A9", "#E11D63", "#2563EB", "#0F766E", "#18181B"].map(function (c) { return '<button class="swatch' + (dz.primary === c ? " on" : "") + '" style="background:' + c + '" onclick="studioSetColor(\'' + c + '\')" aria-label="Colour ' + c + '"></button>'; }).join("") + '</div><input id="dzPrimary" type="color" value="' + v(dz.primary || "#FF6500") + '" style="margin-top:10px;height:44px;padding:4px"></div>' +
+      '<div><label>Secondary colour</label><input id="dzSecondary" type="color" value="' + v(dz.secondary || "#793BFF") + '" style="height:44px;padding:4px"><label>Font combination</label><select id="dzFont"><option value="modern"' + (dz.font === "modern" ? " selected" : "") + '>Modern — Sora + Manrope</option><option value="serif"' + (dz.font === "serif" ? " selected" : "") + '>Classic Serif — Georgia</option><option value="editorial"' + (dz.font === "editorial" ? " selected" : "") + '>Editorial — big magazine type</option><option value="bold"' + (dz.font === "bold" ? " selected" : "") + '>Bold — heavy display type</option></select></div></div>' +
+      '<div class="two"><div><label>Logo image URL</label><input id="dzLogo" value="' + v(dz.logoUrl) + '" placeholder="https://…"></div>' +
+      '<div><label>Banner image URL</label><input id="dzBanner" value="' + v(dz.bannerUrl) + '" placeholder="https://…"></div></div>' +
+      '<div class="two"><div><label>Hero heading</label><input id="dzHeroTitle" value="' + v(dz.heroTitle) + '"></div>' +
+      '<div><label>Hero subtitle</label><input id="dzHeroSub" value="' + v(dz.heroSubtitle) + '"></div></div>' +
+      '<label>Promotional banner text</label><input id="dzPromo" value="' + v(dz.promo) + '" placeholder="e.g. Eid Sale — up to 30% OFF this week">' +
+      '<div class="two"><div><label>Text animation</label><select id="dzAnim"><option value="fade"' + (dz.anim === "fade" ? " selected" : "") + '>Soft fade-in</option><option value="rise"' + (dz.anim === "rise" ? " selected" : "") + '>Rise &amp; reveal</option><option value="none"' + (dz.anim === "none" ? " selected" : "") + '>None</option></select></div>' +
+      '<div><label>Button style</label><select id="dzBtn"><option value="pill"' + (dz.btnStyle === "pill" ? " selected" : "") + '>Rounded pill</option><option value="square"' + (dz.btnStyle === "square" ? " selected" : "") + '>Sharp square</option><option value="outline"' + (dz.btnStyle === "outline" ? " selected" : "") + '>Outline</option></select></div></div>' +
+      '<div class="two"><div><label>Product card layout</label><select id="dzCards"><option value="standard"' + (dz.cardLayout === "standard" ? " selected" : "") + '>Standard grid</option><option value="large"' + (dz.cardLayout === "large" ? " selected" : "") + '>Large imagery</option><option value="compact"' + (dz.cardLayout === "compact" ? " selected" : "") + '>Compact list feel</option></select></div>' +
+      '<div><label>Custom domain (future)</label><input id="dzDomain" value="' + v(o.customDomain) + '" placeholder="e.g. www.yourshop.com"><div class="hint">Your shop already answers at ' + esc(shopAddr(shop.slug)) + ' — a custom domain will reuse this same storefront, products and orders when DNS is connected.</div></div></div>' +
+      '<label>Your website menu (comma separated)</label><input id="dzNav" value="' + v(dz.nav) + '" placeholder="Home, Women, Men, New Arrivals, About Us, Contact"><div class="hint">This becomes the navigation of YOUR shop website — e.g. a tech shop might use: Home, Smartphones, Laptops, Accessories, Offers, About Us, Contact. Labels matching your product categories filter your collection.</div>' +
+      '<label>About your shop (About Us page section)</label><textarea id="dzAbout" rows="3">' + v(dz.description) + '</textarea>' +
+      '<div class="two"><div><label>Facebook link</label><input id="dzFb" value="' + v(o.facebook) + '" placeholder="https://facebook.com/yourpage"></div>' +
+      '<div><label>Instagram link</label><input id="dzIg" value="' + v(o.instagram) + '" placeholder="https://instagram.com/yourshop"></div></div>' +
+      '<label>TikTok link</label><input id="dzTt" value="' + v(o.tiktok) + '" placeholder="https://tiktok.com/@yourshop">' +
+      '<label>Homepage sections (comma separated, in order)</label><input id="dzSections" value="' + v((dz.sections || []).join(", ")) + '" placeholder="hero, collection, story, trust, contact">' +
+      '<button class="btn" style="margin-top:18px" onclick="studioSaveCustomize()">Save Design &amp; Customisation</button></div>';
+  });
+}
+function studioSetColor(c) { var dz = designOf(state.adminShop); dz.primary = c; saveDesign(state.adminShop.slug, dz); renderAdminStudio(state.adminShop); }
+function studioSelect() {
+  var shop = state.adminShop, dz = designOf(shop);
+  dz.template = studioTpl || dz.template;
+  saveDesign(shop.slug, dz);
+  auditLog("design_selected", shop.slug + " → " + dz.template);
+  var m = document.getElementById("studioMsg");
+  if (m) { m.className = "msg okm"; m.textContent = "Design saved — your storefront now uses the " + dz.template.toUpperCase() + " experience. Use Preview Store to see it live."; }
+  toast("Store design saved");
+}
+function studioSaveCustomize() {
+  var shop = state.adminShop, dz = designOf(shop), g = function (id) { var e = document.getElementById(id); return e ? e.value.trim() : ""; };
+  dz.template = studioTpl || dz.template;
+  dz.primary = document.getElementById("dzPrimary").value; dz.secondary = document.getElementById("dzSecondary").value;
+  dz.font = g("dzFont"); dz.logoUrl = g("dzLogo"); dz.bannerUrl = g("dzBanner");
+  dz.heroTitle = g("dzHeroTitle") || shop.name; dz.heroSubtitle = g("dzHeroSub");
+  dz.promo = g("dzPromo"); dz.anim = g("dzAnim"); dz.btnStyle = g("dzBtn"); dz.cardLayout = g("dzCards");
+  dz.nav = g("dzNav"); dz.description = g("dzAbout");
+  dz.sections = g("dzSections") ? g("dzSections").split(",").map(function (x) { return x.trim().toLowerCase(); }).filter(Boolean) : dz.sections;
+  saveDesign(shop.slug, dz);
+  if (!overlay.shops[shop.slug]) overlay.shops[shop.slug] = {};
+  overlay.shops[shop.slug].facebook = g("dzFb"); overlay.shops[shop.slug].instagram = g("dzIg"); overlay.shops[shop.slug].tiktok = g("dzTt");
+  overlay.shops[shop.slug].customDomain = g("dzDomain");
+  saveOverlay();
+  toast("Customisation saved — your storefront is updated");
+  renderAdminStudio(shop);
+}
+
+// ---- Products ----
+function renderAdminProducts(shop) {
+  loadProducts(shop.slug).then(function () {
+    var el = document.getElementById("adminBody"); if (!el) return;
+    var st = subState(shop), locked = st.status === "expired";
+    var products = state.productsByShop[shop.slug] || [];
+    var rows = products.map(function (p) {
+      var imgs = productImages(p);
+      return "<tr><td>" + (imgs.length ? '<img src="' + esc(imgs[0]) + '" style="width:44px;height:44px;border-radius:9px;object-fit:cover" alt="">' : "") + "</td>" +
+        "<td><b>" + esc(p.name) + "</b><br><span style=\"color:var(--ink2)\">" + esc(p.category || "") + " · " + imgs.length + " photo" + (imgs.length === 1 ? "" : "s") + "</span></td>" +
+        "<td>" + fmt(p.price) + (Number(p.discount_percent) ? ' <span class="pill bad">-' + p.discount_percent + "%</span>" : "") + "</td>" +
+        "<td>" + esc(p.stock) + "</td>" +
+        '<td><button class="btn small ghost" onclick="editProduct(\'' + p.id + '\')">Edit</button> <button class="btn small danger" onclick="deleteProduct(\'' + p.id + '\')">Delete</button></td></tr>';
+    }).join("");
+    el.innerHTML =
+      (locked ? '<div class="lockbox"><b>Your free trial has ended.</b> Adding new products is locked until your subscription is active. Your storefront and orders keep working. Go to the <b>Subscription</b> tab to pay ' + fmt(SUB_PRICE) + "/month via Easypaisa.</div>" : "") +
+      '<div class="card" style="margin-bottom:16px"><h3 style="margin:0 0 4px">' + (state.editId ? "Edit Product" : "Add a Product") + "</h3>" +
+      '<p class="hint" style="margin:0 0 6px">Add up to 4 photos — the first is the cover photo customers see.</p><div class="msg" id="pfMsg"></div>' +
+      '<label>Product name *</label><input id="pfName" placeholder="e.g. Handmade Bag">' +
+      '<div class="two"><div><label>Price (Rs) *</label><input id="pfPrice" type="number" min="0" placeholder="1500"></div>' +
+      '<div><label>Discount % (0–90)</label><input id="pfDisc" type="number" min="0" max="90" value="0"></div></div>' +
+      '<div class="two"><div><label>Category</label><select id="pfCat"><option>Women</option><option>Men</option><option>Kids</option><option>Accessories</option><option>Other</option></select></div>' +
+      '<div><label>Stock</label><input id="pfStock" type="number" min="0" value="20"></div></div>' +
+      '<label>Product photos (up to 4)</label><input id="pfPhotos" type="file" accept="image/*" multiple onchange="photosPicked(this)">' +
+      '<div class="pthumbs" id="pfThumbs"></div>' +
+      '<div style="display:flex;gap:8px;margin-top:16px"><button class="btn" ' + (locked && !state.editId ? "disabled" : "") + ' onclick="saveProduct()">' + (state.editId ? "Save Changes" : "+ Add Product") + "</button>" +
+      (state.editId ? '<button class="btn ghost" onclick="cancelEdit()">Cancel</button>' : "") + "</div></div>" +
+      '<div class="card"><h3 style="margin:0 0 10px">Your Products (' + products.length + ')</h3><div class="tblwrap"><table><thead><tr><th></th><th>Product</th><th>Price</th><th>Stock</th><th></th></tr></thead><tbody>' +
+      (rows || '<tr><td colspan="5" style="color:var(--ink2)">No products yet — add your first one above.</td></tr>') + "</tbody></table></div></div>";
+    renderPendingThumbs();
+  });
+}
+function renderPendingThumbs() {
+  var box = document.getElementById("pfThumbs"); if (!box) return;
+  box.innerHTML = state.pendingPhotos.map(function (u, i) {
+    return '<span class="pthumb"><img src="' + esc(u) + '" alt="Product photo ' + (i + 1) + '"><button title="Remove photo" onclick="removePhoto(' + i + ')">×</button></span>';
+  }).join("");
+}
+function removePhoto(i) { state.pendingPhotos.splice(i, 1); renderPendingThumbs(); }
+function photosPicked(input) {
+  var files = Array.prototype.slice.call(input.files || []);
+  if (!files.length) return;
+  var room = 4 - state.pendingPhotos.length;
+  if (room <= 0) { toast("Maximum 4 photos per product"); return; }
+  files.slice(0, room).forEach(function (f) { uploadPhoto(f); });
+  input.value = "";
+}
+function uploadPhoto(file) {
+  var shop = state.adminShop; if (!shop) return;
+  var path = shop.slug + "/" + Date.now() + "-" + Math.floor(Math.random() * 99999) + ".jpg";
+  fetch(SB_URL + "/storage/v1/object/product-images/" + path, {
+    method: "POST",
+    headers: { "apikey": SB_KEY, "Authorization": "Bearer " + authToken(), "Content-Type": file.type || "image/jpeg" },
+    body: file
+  }).then(function (r) {
+    if (r.ok) {
+      state.pendingPhotos.push(SB_URL + "/storage/v1/object/public/product-images/" + path);
+      renderPendingThumbs();
+    } else compressFallback(file);
+  }).catch(function () { compressFallback(file); });
+}
+function compressFallback(file) {
+  var img = new Image(), url = URL.createObjectURL(file);
+  img.onload = function () {
+    var max = 900, sc = Math.min(1, max / Math.max(img.width, img.height));
+    var c = document.createElement("canvas");
+    c.width = Math.round(img.width * sc); c.height = Math.round(img.height * sc);
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    URL.revokeObjectURL(url);
+    state.pendingPhotos.push(c.toDataURL("image/jpeg", 0.82));
+    renderPendingThumbs();
+  };
+  img.onerror = function () { toast("That photo could not be read"); };
+  img.src = url;
+}
+function editProduct(pid) {
+  var shop = state.adminShop;
+  var p = (state.productsByShop[shop.slug] || []).filter(function (x) { return String(x.id) === String(pid); })[0];
+  if (!p) return;
+  state.editId = p.id; state.pendingPhotos = productImages(p).slice();
+  renderAdminProducts(shop);
+  setTimeout(function () {
+    document.getElementById("pfName").value = p.name || "";
+    document.getElementById("pfPrice").value = p.price || "";
+    document.getElementById("pfDisc").value = p.discount_percent || 0;
+    document.getElementById("pfCat").value = p.category || "Women";
+    document.getElementById("pfStock").value = p.stock == null ? 20 : p.stock;
+    renderPendingThumbs();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, 60);
+}
+function cancelEdit() { state.editId = null; state.pendingPhotos = []; renderAdminProducts(state.adminShop); }
+function saveProduct() {
+  var shop = state.adminShop, msg = document.getElementById("pfMsg");
+  var name = document.getElementById("pfName").value.trim();
+  var price = Number(document.getElementById("pfPrice").value);
+  if (!name || !(price > 0)) { msg.className = "msg err"; msg.textContent = "Enter a product name and a price above Rs 0."; return; }
+  var payload = {
+    shop_slug: shop.slug, name: name, price: price,
+    discount_percent: Math.max(0, Math.min(90, Number(document.getElementById("pfDisc").value) || 0)),
+    category: document.getElementById("pfCat").value,
+    stock: Math.max(0, Number(document.getElementById("pfStock").value) || 0),
+    image_url: state.pendingPhotos[0] || null, active: true
+  };
+  var done = function (id) {
+    if (id) { overlay.galleries[id] = state.pendingPhotos.slice(1); saveOverlay(); }
+    state.editId = null; state.pendingPhotos = [];
+    toast("Product saved"); renderAdminProducts(shop);
+  };
+  if (state.editId) {
+    sbUpdate("shop_products", "id=eq." + state.editId, payload).then(function (r) { r ? done(state.editId) : (msg.className = "msg err", msg.textContent = "Save failed. Please try again."); });
+  } else {
+    sbInsert("shop_products", payload).then(function (rows) { rows && rows[0] ? done(rows[0].id) : (msg.className = "msg err", msg.textContent = "The product could not be added. Please try again."); });
+  }
+}
+function deleteProduct(pid) {
+  var shop = state.adminShop;
+  document.getElementById("modalBox").innerHTML = '<h2 style="margin:0 0 6px">Delete this product?</h2><p style="color:var(--ink2)">It will be removed from your storefront immediately.</p>' +
+    '<div style="display:flex;gap:8px;margin-top:14px"><button class="btn danger" onclick="closeModal();doDeleteProduct(\'' + pid + '\')">Yes, Delete</button><button class="btn ghost" onclick="closeModal()">Keep It</button></div>';
+  document.getElementById("modal").classList.add("open");
+}
+function doDeleteProduct(pid) {
+  sbDelete("shop_products", "id=eq." + pid).then(function (ok) {
+    delete overlay.galleries[pid]; saveOverlay();
+    toast(ok ? "Product deleted" : "Delete failed"); renderAdminProducts(state.adminShop);
+  });
+}
+// ---- Orders ----
+function renderAdminOrders(shop) {
+  loadOrders(shop.slug).then(function (orders) {
+    var el = document.getElementById("adminBody"); if (!el) return;
+    var revenue = orders.reduce(function (a, o) { return a + Number(o.total || 0); }, 0);
+    var rows = orders.map(function (o) {
+      var items = Array.isArray(o.items) ? o.items.map(function (i) { return esc(i.name) + " ×" + i.qty; }).join(", ") : esc(String(o.items || ""));
+      return "<tr><td><b>" + esc(o.order_number || "") + "</b><br><span style=\"color:var(--ink2)\">" + esc(new Date(o.created_at).toLocaleDateString("en-PK", { day: "numeric", month: "short", year: "numeric" })) + "</span></td>" +
+        "<td>" + esc(o.customer_name || "") + "<br><span style=\"color:var(--ink2)\">" + esc(o.phone || "") + " · " + esc(o.city || "") + "<br>" + esc(o.address || "") + "</span></td>" +
+        "<td>" + items + "</td><td><b>" + fmt(o.total) + "</b><br><span style=\"color:var(--ink2)\">COD</span></td>" +
+        '<td><select onchange="setOrderStatus(\'' + o.id + '\',this.value)">' + ["Pending", "Confirmed", "Shipped", "Delivered", "Cancelled"].map(function (s) { return '<option' + (o.status === s ? " selected" : "") + ">" + s + "</option>"; }).join("") + "</select></td></tr>";
+    }).join("");
+    el.innerHTML =
+      '<div class="kpi"><div class="card"><b>' + orders.length + "</b><span>Total orders</span></div>" +
+      '<div class="card"><b>' + fmt(revenue) + "</b><span>Total sales (COD)</span></div>" +
+      '<div class="card"><b>' + orders.filter(function (o) { return o.status === "Pending"; }).length + "</b><span>Pending</span></div>" +
+      '<div class="card"><b>' + orders.filter(function (o) { return o.status === "Delivered"; }).length + "</b><span>Delivered</span></div></div>" +
+      '<div class="card"><h3 style="margin:0 0 10px">Orders for ' + esc(shop.name) + '</h3><p class="hint" style="margin:0 0 8px">Only your shop\'s orders are shown here. New orders are also emailed to ' + esc(shop.business_email) + '.</p><div class="tblwrap"><table><thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th></tr></thead><tbody>' +
+      (rows || '<tr><td colspan="5" style="color:var(--ink2)">No orders yet. Share your shop link to get your first order.</td></tr>') + "</tbody></table></div></div>";
+  });
+}
+function setOrderStatus(id, status) {
+  sbUpdate("shop_orders", "id=eq." + id, { status: status }).then(function (r) { toast(r ? "Order marked " + status : "Update failed"); });
+}
+// ---- Settings: every word on the storefront is owner-editable ----
+function renderAdminSettings(shop) {
+  var el = document.getElementById("adminBody"); if (!el) return;
+  var o = ovShop(shop.slug);
+  var v = function (x) { return esc(x || ""); };
+  el.innerHTML =
+    '<div class="card"><h3 style="margin:0 0 4px">Store Settings — ' + esc(shop.name) + '</h3>' +
+    '<p class="hint" style="margin:0">Everything below is yours to write. Save, and your storefront at <b>' + esc(shopAddr(shop.slug)) + '</b> shows exactly your words.</p><div class="msg" id="setMsg"></div>' +
+    '<div class="two"><div><label>Shop Name</label><input id="sName" value="' + v(shop.name) + '"></div>' +
+    '<div><label>Owner Name</label><input id="sOwner" value="' + v(shop.owner_name) + '"></div></div>' +
+    '<label>Shop Tagline</label><input id="sTagline" value="' + v(shop.tagline) + '" placeholder="Shown in small caps at the top of your shop">' +
+    '<div class="two"><div><label>Hero Title</label><input id="sHeroTitle" value="' + v(o.heroTitle) + '" placeholder="e.g. Handmade Collection"></div>' +
+    '<div><label>Hero Subtitle</label><input id="sHeroSub" value="' + v(o.heroSubtitle) + '" placeholder="e.g. Made with heart, from Pakistan"></div></div>' +
+    '<label>Announcement Bar Text</label><input id="sAnnounce" value="' + v(o.announcement) + '" placeholder="e.g. Free delivery on orders over Rs 5,000 — this week only!">' +
+    '<label>About / Welcome Text</label><textarea id="sAbout" rows="3" placeholder="Tell customers about your shop, your craft and your story…">' + v(o.aboutText) + "</textarea>" +
+    '<div class="two"><div><label>Products Heading</label><input id="sCollTitle" value="' + v(o.collectionTitle) + '" placeholder="e.g. Our Collection"></div>' +
+    '<div><label>Contact Info (shown in footer)</label><input id="sContact" value="' + v(o.contactInfo) + '" placeholder="e.g. Call us 9am–9pm, Mon–Sat"></div></div>' +
+    '<label>Footer Text</label><input id="sFooter" value="' + v(o.footerText) + '" placeholder="Your own closing line for the bottom of your shop">' +
+    '<div class="two"><div><label>Business Email (orders go here)</label><input id="sBizEmail" type="email" value="' + v(shop.business_email) + '"><div class="hint">This is also your login email — changing it changes which account manages this shop.</div></div>' +
+    '<div><label>WhatsApp Number</label><input id="sWa" type="tel" value="' + v(shop.whatsapp) + '"></div></div>' +
+    '<label>Your Shop Address</label><input value="' + esc(shopAddr(shop.slug)) + '" readonly><div class="hint">Your free ZYN subdomain address. It activates fully when the zynshops.pk domain is connected.</div>' +
+    '<label>Custom Domain</label><input id="sDomain" value="' + v(o.customDomain) + '" placeholder="e.g. yourshop.pk"><div class="hint">Own a domain? Enter it here and point its CNAME to your ZYN address to use it.</div>' +
+    '<label>Facebook Link</label><input id="sFb" value="' + v(o.facebook) + '" placeholder="https://facebook.com/yourpage">' +
+    '<label>Instagram Link</label><input id="sIg" value="' + v(o.instagram) + '" placeholder="https://instagram.com/yourshop">' +
+    '<label>TikTok Link</label><input id="sTt" value="' + v(o.tiktok) + '" placeholder="https://tiktok.com/@yourshop">' +
+    '<div class="hint">Social links appear on your storefront — one tap opens your profile. Leave blank to hide.</div>' +
+    '<button class="btn" style="margin-top:18px" onclick="saveSettings()">Save Settings</button></div>';
+}
+function saveSettings() {
+  var shop = state.adminShop, msg = document.getElementById("setMsg");
+  var g = function (id) { return document.getElementById(id).value.trim(); };
+  var payload = {
+    name: g("sName") || shop.name, owner_name: g("sOwner"), tagline: g("sTagline"),
+    business_email: g("sBizEmail") || shop.business_email, whatsapp: g("sWa") || null
+  };
+  sbUpdate("shops", "id=eq." + shop.id, payload).then(function (rows) {
+    if (!rows) { msg.className = "msg err"; msg.textContent = "Settings could not be saved. Please try again."; return; }
+    overlay.shops[shop.slug] = {
+      heroTitle: g("sHeroTitle"), heroSubtitle: g("sHeroSub"), announcement: g("sAnnounce"),
+      aboutText: g("sAbout"), collectionTitle: g("sCollTitle"), contactInfo: g("sContact"),
+      footerText: g("sFooter"), customDomain: g("sDomain"),
+      facebook: g("sFb"), instagram: g("sIg"), tiktok: g("sTt")
+    };
+    saveOverlay();
+    loadShops().then(function () {
+      state.adminShop = findShop(shop.slug);
+      msg.className = "msg okm"; msg.textContent = "Saved. Your storefront now shows your new text.";
+      toast("Settings saved");
+    });
+  });
+}
+// ---- Subscription ----
+function renderAdminSubscription(shop) {
+  var el = document.getElementById("adminBody"); if (!el) return;
+  var st = subState(shop), o = ovShop(shop.slug);
+  el.innerHTML =
+    '<div class="card"><h3 style="margin:0 0 6px">Subscription — ' + fmt(SUB_PRICE) + '/month</h3>' +
+    '<p style="margin:0 0 6px">Status: <span class="pill ' + (st.status === "expired" ? "bad" : st.status === "active" ? "ok" : "warn") + '">' +
+    (st.status === "trial" ? "Free trial · " + st.daysLeft + " days left" : st.status === "active" ? "Active · " + st.daysLeft + " days left" : "Expired") + "</span></p>" +
+    '<p style="color:var(--ink2)">Every shop starts with a <b>30-day free trial</b>. When it ends, adding new products locks until the subscription is active — your storefront and orders always keep working.</p>' +
+    '<div class="lockbox" style="margin:14px 0"><b>Pay with Easypaisa</b><br>Send <b>' + fmt(SUB_PRICE) + '</b> to:<br>Account title: <b>' + PAY_NAME + '</b><br>Number: <b>' + PAY_NUMBER + '</b><br><span style="font-size:13.5px">Then submit the TrxID from your Easypaisa confirmation SMS below. The platform admin verifies and approves it, and your subscription activates for 30 days.</span></div>' +
+    '<div class="msg" id="subMsg"></div>' +
+    '<div class="two"><div><label>Easypaisa TrxID *</label><input id="subTrx" placeholder="e.g. 1234567890"></div>' +
+    '<div><label>Your Easypaisa number *</label><input id="subSender" type="tel" placeholder="03XX XXXXXXX"></div></div>' +
+    '<button class="btn" style="margin-top:16px" onclick="submitSubscription()">Submit for Approval</button>' +
+    (o.lastSub ? '<p class="hint" style="margin-top:12px">Last submission: TrxID ' + esc(o.lastSub.trxid) + " · " + esc(o.lastSub.when) + " · Status: <b>" + esc(o.lastSub.status) + "</b></p>" : "") +
+    "</div>";
+}
+function submitSubscription() {
+  var shop = state.adminShop, msg = document.getElementById("subMsg");
+  var trx = document.getElementById("subTrx").value.trim(), sender = document.getElementById("subSender").value.trim();
+  if (trx.length < 4 || sender.length < 7) { msg.className = "msg err"; msg.textContent = "Enter the TrxID and the Easypaisa number you sent from."; return; }
+  sbInsert("subscription_requests", { trxid: trx, sender_phone: sender, amount: SUB_PRICE, status: "pending" }).then(function (rows) {
+    if (!rows) { msg.className = "msg err"; msg.textContent = "Submission failed. Please try again."; return; }
+    if (!overlay.shops[shop.slug]) overlay.shops[shop.slug] = {};
+    overlay.shops[shop.slug].lastSub = { trxid: trx, when: new Date().toLocaleDateString("en-PK", { day: "numeric", month: "short", year: "numeric" }), status: "Pending approval" };
+    saveOverlay();
+    msg.className = "msg okm"; msg.textContent = "Submitted. Your payment will be verified and approved shortly.";
+    renderAdminSubscription(shop);
+  });
+}
+
+// ================= SUPER ADMIN (hidden route — linked nowhere) =================
+/* ================= SUPER ADMIN — PRIVATE CONTROL PANEL =================
+   Reachable ONLY via the hidden #/super-admin route (linked nowhere on
+   the public site) and ONLY for Bilal's verified Supabase session
+   (zaynfaisalzf@gmail.com). There is no Super Admin sign-up anywhere.
+   Sellers and customers who reach this route get "Access denied".
+   Role checks here mirror the database rules: shops are matched to
+   owners by their server-stored business_email, orders are scoped by
+   shop_slug, and no service-role key exists in this file. */
+function viewSuperAdmin() {
+  if (!state.user) { viewLogin("login", "super"); return; }
+  if (!isSuper()) {
+    document.getElementById("app").innerHTML = platformBar() +
+      '<div class="wrap"><div class="authbox"><div class="card" style="text-align:center"><h2 style="margin:0 0 6px">Access denied</h2>' +
+      '<p style="color:var(--ink2)">This is a private control panel restricted to the platform owner. You are signed in as ' + esc(state.user.email) + ' — seller and customer accounts can never access it.</p>' +
+      '<a class="btn" href="#/admin">Go to My Dashboard</a></div></div></div>' + platformFoot();
+    return;
+  }
+  var app = document.getElementById("app");
+  app.innerHTML = platformBar() + '<div class="wrap"><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:22px"><h2 class="sec" style="margin:0">ZYN Super Admin</h2><span class="pill soft">Private Control Panel</span></div>' +
+    '<p class="sub">Signed in as ' + esc(state.user.email) + ' (platform owner). Everything on the marketplace: shops, approvals, orders, money, payouts and platform settings. Sellers only ever see their own shop — never this page, never these totals.</p><div id="saBody"><div class="loading"><span class="spin"></span> Loading platform data…</div></div></div>' + platformFoot();
+  Promise.all([
+    sbGet("subscription_requests", "select=*&order=created_at.desc"),
+    sbGet("shop_orders", "select=*&order=created_at.desc&limit=500"),
+    loadAllProducts()
+  ]).then(function (res) {
+    var el = document.getElementById("saBody"); if (!el) return;
+    var reqs = res[0] || [], orders = res[1] || [];
+    var now = Date.now(), day = 86400000;
+    function salesSince(ms) { return orders.filter(function (o) { return o.status !== "Cancelled" && (now - new Date(o.created_at).getTime()) <= ms; }).reduce(function (a, o) { return a + Number(o.total || 0); }, 0); }
+    var grossAll = orders.filter(function (o) { return o.status !== "Cancelled"; }).reduce(function (a, o) { return a + Number(o.total || 0); }, 0);
+    var customers = {}; orders.forEach(function (o) { if (o.phone) customers[o.phone] = 1; });
+    var byShop = {};
+    state.shops.forEach(function (s) { byShop[s.slug] = []; });
+    orders.forEach(function (o) { if (!byShop[o.shop_slug]) byShop[o.shop_slug] = []; byShop[o.shop_slug].push(o); });
+    var apprCount = { approved: 0, pending: 0, rejected: 0, suspended: 0 };
+    state.shops.forEach(function (s) { var a = approvalOf(s); if (apprCount[a] != null) apprCount[a]++; });
+    var totalProducts = state.shops.reduce(function (a, s) { return a + (state.productsByShop[s.slug] || []).length; }, 0);
+    var totalCommission = 0, totalPaidOut = 0;
+    state.shops.forEach(function (s) { totalCommission += shopMoney(byShop[s.slug]).commission; totalPaidOut += payoutsOf(s.slug).reduce(function (a, x) { return a + Number(x.amount || 0); }, 0); });
+    var ps = platformSettings();
+    var rrows = reqs.map(function (r) {
+      return "<tr><td>" + esc(new Date(r.created_at).toLocaleDateString("en-PK", { day: "numeric", month: "short" })) + "</td><td><b>" + esc(r.trxid) + "</b></td><td>" + esc(r.sender_phone) + "</td><td>" + fmt(r.amount) + "</td>" +
+        '<td><span class="pill ' + (r.status === "approved" ? "ok" : r.status === "rejected" ? "bad" : "warn") + '">' + esc(r.status) + "</span></td>" +
+        '<td>' + (r.status === "pending" ? '<button class="btn small" onclick="saRequest(\'' + r.id + '\',\'approved\')">Approve</button> <button class="btn small danger" onclick="saRequest(\'' + r.id + '\',\'rejected\')">Reject</button>' : "") + "</td></tr>";
+    }).join("");
+    var srows = state.shops.map(function (s) {
+      var st = subState(s), a = approvalOf(s), m = shopMoney(byShop[s.slug]);
+      var paid = payoutsOf(s.slug).reduce(function (x, y) { return x + Number(y.amount || 0); }, 0);
+      var feat = overlay.featured && overlay.featured[s.slug];
+      return "<tr><td><b>" + esc(s.name) + (s.slug === "zyn" ? " ★ Official" : "") + "</b><br><span style=\"color:var(--ink2)\">" + esc(shopAddr(s.slug)) + " · " + (state.productsByShop[s.slug] || []).length + " products · " + byShop[s.slug].length + " orders</span></td>" +
+        "<td>" + esc(s.owner_name || "") + "<br><span style=\"color:var(--ink2)\">" + esc(s.business_email) + "</span></td>" +
+        '<td><span class="pill appr-' + a + '">' + a + '</span><br><span class="pill ' + (st.status === "expired" ? "bad" : st.status === "active" ? "ok" : "warn") + '" style="margin-top:4px">' + st.status + (st.daysLeft ? " · " + st.daysLeft + "d" : "") + "</span></td>" +
+        "<td>" + fmt(m.gross) + "<br><span style=\"color:var(--ink2)\">comm " + fmt(m.commission) + " · net " + fmt(m.net - paid) + "</span></td>" +
+        '<td style="white-space:nowrap">' +
+        (a !== "approved" ? '<button class="btn small" onclick="saSetApproval(\'' + s.slug + '\',\'approved\')">Approve</button> ' : "") +
+        (a !== "rejected" ? '<button class="btn small ghost" onclick="saSetApproval(\'' + s.slug + '\',\'rejected\')">Reject</button> ' : "") +
+        (a === "approved" ? '<button class="btn small danger" onclick="saSetApproval(\'' + s.slug + '\',\'suspended\')">Suspend</button> ' : "") +
+        (a === "suspended" ? '<button class="btn small" onclick="saSetApproval(\'' + s.slug + '\',\'approved\')">Reactivate</button> ' : "") +
+        '<button class="btn small ghost" onclick="saToggleFeatured(\'' + s.slug + '\')">' + (feat ? "★ Featured" : "☆ Feature") + '</button> ' +
+        '<button class="btn small ghost" onclick="saActivate(\'' + s.id + '\')">+30d Sub</button> ' +
+        ((m.net - paid) > 0 ? '<button class="btn small" onclick="saMarkPayout(\'' + s.slug + '\',' + (m.net - paid) + ')">Pay Out ' + fmt(m.net - paid) + "</button>" : "") +
+        "</td></tr>";
+    }).join("");
+    var orows = orders.slice(0, 60).map(function (o) {
+      var parent = /^ZYN-\d+-\d+$/.test(o.order_number || "") ? o.order_number.replace(/-\d+$/, "") : "—";
+      var sh = findShop(o.shop_slug);
+      return "<tr><td><b>" + esc(o.order_number) + "</b><br><span style=\"color:var(--ink2)\">parent " + esc(parent) + "</span></td><td>" + esc(sh ? sh.name : o.shop_slug) + "</td><td>" + esc(o.customer_name || "") + "<br><span style=\"color:var(--ink2)\">" + esc(o.phone || "") + " · " + esc(o.city || "") + "</span></td><td>" + fmt(o.total) + "</td><td>" + esc(o.status) + "</td><td>" + esc(new Date(o.created_at).toLocaleDateString("en-PK", { day: "numeric", month: "short" })) + "</td></tr>";
+    }).join("");
+    var auditRows = (overlay.audit || []).slice(0, 10).map(function (x) { return '<div class="notif"><span style="font-weight:800;color:var(--purple2)">✓</span><div><b>' + esc(x.action) + '</b> — ' + esc(x.detail) + '<br><span style="color:var(--ink2);font-size:12.5px">' + esc(new Date(x.when).toLocaleString("en-PK")) + ' · by ' + esc(x.by) + '</span></div></div>'; }).join("");
+    el.innerHTML =
+      '<div class="kpi">' +
+      '<div class="card"><b>' + state.shops.length + '</b><span>Shops · ' + apprCount.approved + ' approved · ' + apprCount.pending + ' pending · ' + apprCount.suspended + ' suspended · ' + apprCount.rejected + ' rejected</span></div>' +
+      '<div class="card"><b>' + totalProducts + '</b><span>Total products on the marketplace</span></div>' +
+      '<div class="card"><b>' + orders.length + '</b><span>Total orders · ' + Object.keys(customers).length + ' customers</span></div>' +
+      '<div class="card"><b>' + fmt(grossAll) + '</b><span>Total marketplace sales (non-cancelled)</span></div></div>' +
+      '<div class="kpi">' +
+      '<div class="card"><b>' + fmt(salesSince(day)) + '</b><span>Sales today</span></div>' +
+      '<div class="card"><b>' + fmt(salesSince(7 * day)) + '</b><span>Sales this week</span></div>' +
+      '<div class="card"><b>' + fmt(salesSince(30 * day)) + '</b><span>Sales this month</span></div>' +
+      '<div class="card"><b>' + fmt(salesSince(365 * day)) + '</b><span>Sales this year</span></div></div>' +
+      '<div class="kpi">' +
+      '<div class="card"><b>' + fmt(totalCommission) + '</b><span>Commission earned (' + ps.commissionPct + '% of delivered)</span></div>' +
+      '<div class="card"><b>' + fmt(totalPaidOut) + '</b><span>Payouts completed to sellers</span></div>' +
+      '<div class="card"><b>' + fmt(grossAll) + '</b><span>COD orders value (all sales are COD)</span></div>' +
+      '<div class="card"><b>Rs 0</b><span>Online transactions (COD only — Safepay plugs in later, webhook-verified)</span></div></div>' +
+      '<div class="card" style="margin-bottom:16px"><h3 style="margin:0 0 10px">All Shops — approval, moderation, earnings (' + state.shops.length + ')</h3><div class="tblwrap"><table><thead><tr><th>Shop</th><th>Owner</th><th>Status</th><th>Sales / Money</th><th>Actions</th></tr></thead><tbody>' + srows + "</tbody></table></div>" +
+      '<p class="hint">Approve publishes a shop on the marketplace and its own website. Suspend/Reject hides it from customers instantly — its data, products and orders are never deleted. Feature marks a shop for homepage promotion.</p>' +
+      '<p class="hint"><b>Approval storage note:</b> the Supabase shops table does not have an approval-status column yet, so approval decisions are saved in the per-shop overlay in this browser. Every change is also sent to the database, so approvals will start syncing automatically once an <b>approval_status</b> column is added to the shops table. Until then, an approval made in this browser does not yet carry over to other browsers or devices.</p></div>' +
+      '<div class="card" style="margin-bottom:16px"><h3 style="margin:0 0 10px">Marketplace Orders — parent orders &amp; seller suborders (' + orders.length + ')</h3><div class="tblwrap"><table><thead><tr><th>Suborder</th><th>Seller</th><th>Customer</th><th>Total</th><th>Status</th><th>Date</th></tr></thead><tbody>' +
+      (orows || '<tr><td colspan="6" style="color:var(--ink2)">No orders yet.</td></tr>') + "</tbody></table></div>" +
+      '<p class="hint">A multi-shop checkout creates one parent order (e.g. ZYN-1234) plus one suborder per seller (ZYN-1234-1, ZYN-1234-2…). Each seller sees only their own suborder in their dashboard; only you see the full parent picture here.</p></div>' +
+      '<div class="two"><div class="card"><h3 style="margin:0 0 10px">Platform Settings</h3>' +
+      '<label>Marketplace commission % (on delivered orders)</label><input id="psComm" type="number" min="0" max="50" value="' + ps.commissionPct + '">' +
+      '<label>Homepage announcement</label><input id="psAnn" value="' + esc(ps.announcement) + '" placeholder="e.g. Eid Sale is live across ZYN">' +
+      '<label>Payment providers</label><input value="Cash on Delivery (active) · Safepay (ready to connect — webhook verification required)" readonly>' +
+      '<label>Order email notifications</label><input value="send-order-email Edge Function — each order emailed ONLY to its own shop\'s business email" readonly>' +
+      '<button class="btn" style="margin-top:16px" onclick="saSavePlatform()">Save Platform Settings</button><div class="msg" id="psMsg"></div></div>' +
+      '<div class="card"><h3 style="margin:0 0 10px">Admin Audit Log</h3>' + (auditRows || '<p style="color:var(--ink2);margin:0">No admin actions logged yet. Approvals, suspensions, payouts and settings changes are recorded here.</p>') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h3 style="margin:0 0 10px">Easypaisa Subscription Requests (' + reqs.length + ')</h3><div class="tblwrap"><table><thead><tr><th>Date</th><th>TrxID</th><th>Sender</th><th>Amount</th><th>Status</th><th></th></tr></thead><tbody>' +
+      (rrows || '<tr><td colspan="6" style="color:var(--ink2)">No payment requests yet.</td></tr>') + "</tbody></table></div>" +
+      '<p class="hint">After approving a payment, use “+30d Sub” on that shop above to activate its subscription for 30 days (' + fmt(SUB_PRICE) + '/month platform plan).</p></div>';
+  });
+}
+function saSetApproval(slug, status) {
+  setApproval(slug, status);
+  auditLog("shop_" + status, slug);
+  toast("Shop " + slug + " → " + status);
+  viewSuperAdmin();
+}
+function saToggleFeatured(slug) {
+  overlay.featured = overlay.featured || {};
+  overlay.featured[slug] = !overlay.featured[slug];
+  saveOverlay();
+  auditLog(overlay.featured[slug] ? "shop_featured" : "shop_unfeatured", slug);
+  viewSuperAdmin();
+}
+function saMarkPayout(slug, amount) {
+  recordPayout(slug, amount, "Marked paid by Super Admin");
+  auditLog("payout_paid", slug + " · " + fmt(amount));
+  toast("Payout of " + fmt(amount) + " recorded for " + slug);
+  viewSuperAdmin();
+}
+function saSavePlatform() {
+  var c = Number(document.getElementById("psComm").value);
+  if (isNaN(c) || c < 0 || c > 50) { var m = document.getElementById("psMsg"); m.className = "msg err"; m.textContent = "Commission must be between 0% and 50%."; return; }
+  savePlatformSettings({ commissionPct: c, announcement: document.getElementById("psAnn").value.trim() });
+  auditLog("platform_settings", "commission " + c + "%");
+  var m2 = document.getElementById("psMsg"); m2.className = "msg okm"; m2.textContent = "Platform settings saved.";
+  toast("Platform settings saved");
+}
+function saRequest(id, status) {
+  sbUpdate("subscription_requests", "id=eq." + id, { status: status }).then(function (r) { toast(r ? "Request " + status : "Update failed"); auditLog("subscription_" + status, id); viewSuperAdmin(); });
+}
+function saActivate(shopId) {
+  var exp = new Date(Date.now() + 30 * 86400000).toISOString();
+  sbUpdate("shops", "id=eq." + shopId, { subscription_status: "active", subscription_expires_at: exp }).then(function (r) {
+    toast(r ? "Shop activated for 30 days" : "Activation failed");
+    auditLog("subscription_activated", shopId);
+    loadShops().then(viewSuperAdmin);
+  });
+}
+
+// ================= ROUTER & BOOT =================
+/* Scroll-reveal: cards fade/slide in as they enter the viewport. */
+var revealObs = null;
+function armReveal() {
+  var els = document.querySelectorAll(".pcard,.feat .card,.shopgrid .card,.kpi .card");
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (revealObs) revealObs.disconnect();
+  revealObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); revealObs.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  els.forEach(function (el, i) {
+    el.classList.add("rv");
+    el.style.transitionDelay = (i % 4) * 60 + "ms";
+    revealObs.observe(el);
+  });
+}
+function parseRoute() {
+  var h = location.hash || "#/";
+  var q = h.indexOf("?");
+  var path = q === -1 ? h : h.slice(0, q);
+  var params = q === -1 ? "" : h.slice(q + 1);
+  if (path.indexOf("#/shop/") === 0) return { name: "shop", slug: decodeURIComponent(path.slice(7)) };
+  if (path === "#/login") return { name: "login", mode: /mode=signup/.test(params) ? "signup" : /mode=forgot/.test(params) ? "forgot" : "login" };
+  if (path === "#/admin") return { name: "admin" };
+  if (path === "#/track") return { name: "track" };
+  if (path === "#/super-admin") return { name: "super" };
+  return { name: "home" };
+}
+function route() {
+  closeCart(); closeModal(); stopCountdown();
+  var r = parseRoute(); state.route = r;
+  window.scrollTo(0, 0);
+  if (r.name === "shop") { shopFilter = { q: "", cat: "All", sort: "featured", wishOnly: false }; viewShop(r.slug); }
+  else if (r.name === "login") { state.user ? viewAdmin() : viewLogin(r.mode, "admin"); }
+  else if (r.name === "admin") viewAdmin();
+  else if (r.name === "track") viewTrack();
+  else if (r.name === "super") viewSuperAdmin();
+  else viewHome();
+  armReveal();
+}
+window.addEventListener("hashchange", route);
+// If Supabase emailed a magic link instead of a code, it returns with
+// tokens in the URL hash — complete the login from those.
+(function bootAuth() {
+  var h = location.hash || "";
+  if (h.indexOf("access_token=") !== -1) {
+    var m = h.match(/access_token=([^&]+)/);
+    if (m) {
+      var tok = decodeURIComponent(m[1]);
+      history.replaceState(null, "", location.pathname + location.search + "#/");
+      authFetchUser(tok).then(function (u) {
+        if (u && u.email) { setSession(tok, u); toast("Signed in as " + u.email); }
+        boot();
+      });
+      return;
+    }
+  }
+  boot();
+})();
+function boot() { loadShops().then(route); }
+</script>
+</body>
+</html>
